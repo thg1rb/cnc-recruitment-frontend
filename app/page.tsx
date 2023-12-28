@@ -1,7 +1,3 @@
 export default function Home() {
-	return (
-		<main>
-			CNC HOME
-		</main>
-	)
+  return <main>CNC HOME</main>;
 }
