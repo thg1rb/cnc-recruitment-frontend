@@ -36,7 +36,7 @@ const components: { title: string; href: string }[] = [
   },
   {
     title: "Contact",
-    href: "/",
+    href: "/contact",
   },
 ];
 
