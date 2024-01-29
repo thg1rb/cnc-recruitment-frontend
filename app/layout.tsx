@@ -26,7 +26,7 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <Navbar />
-          <div className="px-[33px] sm:px-[56px] md:px-[78px] py-[5.8rem]">
+          <div className="px-[33px] sm:px-[56px] md:px-[100px] py-[5.8rem]">
             {children}
           </div>
         </ThemeProvider>
