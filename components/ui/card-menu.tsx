@@ -34,31 +34,27 @@ const AnnounceCard = () => {
 };
 
 const ThreadCard = () => {
-  return (
-    <div className="flex flex-row w-[768px] h-[225px] bg-white rounded-[10px] hover:shadow-[16px_8px_30px_-3px_rgba(0,0,0,0.11)]">
-      <link
-        rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,200,0,0"
-      />
-      <div className="basis-[543px] px-[25px] py-[16px]">
-        <div className=" flex flex-col justify-between">
-          <div className=" flex flex-row justify-between mb-[10px]">
-            <span className=" text-gray-800 text-[15px]">John Doe</span>
-            <span className=" text-gray-400 text-[11px]">18h ago</span>
-          </div>
-          <div className=" font-bold text-[18px] pr-[60px] pb-[10px] h-[70px]">
-            Morbi habitasse felis nulla arcu, morbi ultricies Morbi habitasse
-            felis nulla.{" "}
-          </div>
-          <div className=" text-ellipsis  text-[15px] overflow-hidden pr-[60px] pb-[20px] h-[50px]">
-            Volutpat tellus porta felis, accumsan. Praesent quis amet et
-            scelerisque dictum fringilla id Volutpat tellus porta felis,
-            accumsan. Praesent quis amet et scelerisque dictum fringilla id
-          </div>
-          <div className="grid grid-cols-2 pt-[15px]">
-            <div className="inline-flex items-center  gap-[10px]">
-              <span className="material-symbols-outlined">sell</span>
-              <span className="text-[11px]">Soceity</span>
+    return(
+        <div className="flex flex-row w-[700px] h-[225px] bg-white rounded-[10px] hover:shadow-[16px_8px_30px_-3px_rgba(0,0,0,0.11)]">
+            <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,200,0,0" />
+            <div className='basis-[475px] px-[25px] py-[16px]'>
+                <div className=' flex flex-col justify-between'>
+                    <div className=' flex flex-row justify-between mb-[10px]'>    
+                        <span className=' text-gray-800 text-[15px]'>John Doe</span>                                                
+                        <span className=' text-gray-400 text-[11px]'>18h ago</span>
+                    </div>
+                    <div className=' font-bold text-[18px] pr-[50px] pb-[10px] h-[70px]'>Morbi habitasse felis nulla arcu, morbi ultricies Morbi habitasse felis nulla. </div>
+                    <div className=' text-ellipsis  text-[15px] overflow-hidden pr-[60px] pb-[20px] h-[50px]'>Volutpat tellus porta felis, accumsan. Praesent quis amet et scelerisque dictum fringilla id Volutpat tellus porta felis, accumsan. Praesent quis amet et scelerisque dictum fringilla id</div>
+                    <div className='grid grid-cols-2 pt-[15px]'>
+                        <div className='inline-flex items-center  gap-[10px]'>
+                            <span className="material-symbols-outlined">sell</span>
+                            <span className='text-[11px]'>Soceity</span>
+                        </div>
+                        <div className=' justify-self-end'>
+                            <BookmarkIcon/>
+                        </div>
+                    </div>
+                </div>
             </div>
             <div className=" justify-self-end">
               <BookmarkIcon />
