@@ -1,7 +1,6 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
- 
 
 @layer base {
   :root {
@@ -52,7 +51,7 @@
 
 @layer base {
   h1 {
-    @apply scroll-m-20 text-4xl font-extrabold tracking-tight lg:text-5xl ;
+    @apply scroll-m-20 text-4xl font-extrabold tracking-tight lg:text-5xl;
   }
 
   h2 {
@@ -106,9 +105,8 @@
   .link {
     @apply pl-2 text-base hidden md:block;
   }
-
 }
- 
+
 @layer base {
   * {
     @apply border-border;

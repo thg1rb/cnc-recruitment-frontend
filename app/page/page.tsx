@@ -1,12 +1,15 @@
-import Reward from "@/components/Reward"
+import Reward from '@/components/Reward';
 
 export default function Home() {
-	return (
-        <div className="flex flex-col justify-center items-center">
-            <p className="text-3xl font-bold my-10">Award</p>
-            <Reward image="/assets/images/rewardImage.png" name="Morbi habitasse felis nulla arcu, morbi ultricies Morbi habitasse felis nulla."
-            description="Volutpat tellus porta felis, accumsan. Praesent quis amet et scelerisque dictum fringilla id. Volutpat tellus porta felis, accumsan. Praesent quis amet et scelerisque dictum fringilla id. Volutpat tellus porta felis, accumsan. Praesent quis amet et scelerisque dictum fringilla id."
-            date="16 Sep. 2023" />
-        </div>
-	)
+  return (
+    <div className='flex flex-col justify-center items-center'>
+      <p className='text-3xl font-bold my-10'>Award</p>
+      <Reward
+        image='/assets/images/rewardImage.png'
+        name='Morbi habitasse felis nulla arcu, morbi ultricies Morbi habitasse felis nulla.'
+        description='Volutpat tellus porta felis, accumsan. Praesent quis amet et scelerisque dictum fringilla id. Volutpat tellus porta felis, accumsan. Praesent quis amet et scelerisque dictum fringilla id. Volutpat tellus porta felis, accumsan. Praesent quis amet et scelerisque dictum fringilla id.'
+        date='16 Sep. 2023'
+      />
+    </div>
+  );
 }
