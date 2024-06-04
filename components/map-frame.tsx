@@ -1,7 +1,7 @@
 import { motion, useMotionTemplate, useMotionValue } from "framer-motion";
 import { MouseEvent } from "react";
 
-export default function MapImage() {
+export default function MapFrame() {
   let mouseX = useMotionValue(0);
   let mouseY = useMotionValue(0);
 
@@ -29,14 +29,17 @@ export default function MapImage() {
           `,
         }}
       />
-      <div
-        className="bg-cover h-full w-full rounded-md"
+      <iframe
+        className="h-full w-full rounded-md"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d636.6304985088863!2d100.57090076669508!3d13.845906907816701!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29ce08d294265%3A0xb6124cce024b954f!2z4Lit4Liy4LiE4Liy4Lij4Lin4Li04LiX4Lii4Liy4Lio4Liy4Liq4LiV4Lij4LmM4LiB4Liy4Lii4Lig4Liy4LieIDQ1IOC4m-C4tSBLaHdhZW5nIExhdCBZYW8sIEtoZXQgQ2hhdHVjaGFrLCBLcnVuZyBUaGVwIE1haGEgTmFraG9uIDEwOTAw!5e0!3m2!1sen!2sth!4v1717516934909!5m2!1sen!2sth"
         style={{
-          backgroundImage: `url('/image/map.png')`,
+          border: 0,
           position: "relative",
           zIndex: 1,
         }}
-      ></div>
+        aria-hidden="false"
+        tabIndex={0}
+      ></iframe>
     </div>
   );
 }

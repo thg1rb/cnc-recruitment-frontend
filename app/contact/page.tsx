@@ -1,5 +1,6 @@
 "use client";
 import { Button } from "@/components/ui/button";
+import Link from "next/link";
 
 import {
   FaFacebookSquare,
@@ -9,7 +10,7 @@ import {
 } from "react-icons/fa";
 import { LuMapPin } from "react-icons/lu";
 import { GoMail } from "react-icons/go";
-import MapImage from "@/components/map-image";
+import MapFrame from "@/components/map-frame";
 export default function Page() {
   return (
     <main>
@@ -19,35 +20,35 @@ export default function Page() {
           <h1>Contact us</h1>
           {/* <span>We'd love to talk about how we can help you.</span> */}
           <div className="text-center gap-x-7 py-6 mt-5 lg:mt-8">
-            <a href="https://www.facebook.com/CNCXisAwesome?mibextid=2JQ9oc">
+            <Link href="https://www.facebook.com/CNCXisAwesome?mibextid=2JQ9oc">
               <Button variant="link">
                 <FaFacebookSquare className="icon" />
-                <a className="link">CNC X</a>
+                <span className="link">CNC X</span>
               </Button>
-            </a>
-            <a href="https://www.instagram.com/cnc.csku?igsh=YTdiczFmeHAwcmd5">
+            </Link>
+            <Link href="https://www.instagram.com/cnc.csku?igsh=YTdiczFmeHAwcmd5">
               <Button variant="link">
                 <FaInstagram className="icon" />
-                <a className="link">cnc.csku</a>
+                <span className="link">cnc.csku</span>
               </Button>
-            </a>
-            <a href="https://youtube.com/@cnclabku2989?si=tt8BtTOaBDhg9JWa">
+            </Link>
+            <Link href="https://youtube.com/@cnclabku2989?si=tt8BtTOaBDhg9JWa">
               <Button variant="link">
                 <FaYoutube className="icon" />
-                <a className="link">CNC Lab @KU</a>
+                <span className="link">CNC Lab @KU</span>
               </Button>
-            </a>
-            <a href="mailto:cnc.csku@gmail.com">
+            </Link>
+            <Link href="mailto:cnc.csku@gmail.com">
               <Button variant="link">
                 <GoMail className="icon" />
-                <a className="link">cnc.csku@gmail.com</a>
+                <span className="link">cnc.csku@gmail.com</span>
               </Button>
-            </a>
+            </Link>
           </div>
         </div>
 
         <div className="mt-5 lg:mt-10 grid items-center lg:grid-cols-2 gap-6 lg:gap-16">
-          <MapImage />
+          <MapFrame />
 
           <div className="flex-col h-full items-start divide-y divide-gray-200 dark:divide-gray-800">
             <div className="flex gap-x-7 py-6">
