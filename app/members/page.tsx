@@ -1,4 +1,4 @@
-import MemberComponent from '@/components/member-component';
+import MemberComponent from '@/components/MemberComponent';
 
 export default function Members() {
 
