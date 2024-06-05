@@ -1,5 +1,5 @@
 
-import AwardCard from "@/components/AwardCard"
+import AwardCard from "@/components/awardCard"
 
 export default function Home() {
 	return (

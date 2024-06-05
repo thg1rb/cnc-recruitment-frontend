@@ -7,14 +7,13 @@ interface AwardProps {
     image: string;
     date: string;
     id?: number;
-    goto?: string;
 }
 
 
-export default function AwardCard({name, description, image, date, id, goto}: AwardProps) {
+export default function AwardCard({name, description, image, date, id}: AwardProps) {
     return (
         <Link
-            href={goto ? goto : `/awards/${id}`}
+            href={`/awards/${id}`}
             className="flex flex-col justify-center items-center"
         >
             <div className="md:flex w-[80%] lg:w-[50%] shadow-lg p-2 hover:scale-105 transition-transform duration-300 ease-in-out">
