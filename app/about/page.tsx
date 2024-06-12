@@ -2,7 +2,7 @@
 import Image from 'next/image';
 import logo from '@/public/image/cnclogo.png';
 import pic from '@/public/image/pics.png';
-import {awards} from '@/data/about'
+import {about} from '@/data/about'
 import Activity from '@/components/ActivityCard';
 
 export default function AboutPage() {
@@ -40,7 +40,7 @@ export default function AboutPage() {
 
       </div>
       <div className='flex flex-col gap-20'>
-      {awards.map((data)=>(
+      {about.map((data)=>(
         <Activity activities={data.activities} image={data.image} quote={data.quote} key={data.key} detail={data.detail}/>
        ))}
        </div>
