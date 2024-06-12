@@ -1,0 +1,49 @@
+'use client';
+import Image from 'next/image';
+import logo from '@/public/image/cnclogo.png';
+import pic from '@/public/image/pics.png';
+import {awards} from '@/data/about'
+import Activity from '@/components/ActivityCard';
+
+export default function AboutPage() {
+  return (
+    <main className='flex flex-col justify-center items-center gap-20' >
+      <div className='flex flex-col justify-center justify-items-center items-center text-center gap-5'>
+        <Image
+          src={logo}
+          width={266}
+          priority
+          alt='logo'
+        />
+        <h1>Communications, Integrated Systems </h1>
+        <h1>and Cloud Research Laboratory </h1>
+        <p className='text-balance '>ห้องปฏิบัติการและวิจัย CNC สังกัดภาควิชาวิทยาการคอมพิวเตอร์ <br/>คณะวิทยาศาสตร์ มหาวิทยาลัยเกษตรศาสตร์ บางเขน</p>
+      </div>
+      <div className='w-4/5'>
+        <div className='flex justify-center justify-items-center items-center '>
+          <div  className='flex flex-col gap-2 w-3/5'>
+            <p className='text-sky-600 '>กิจกรรมและงานวิจัย</p>
+            <h1>Activities & Research</h1>
+            <p>Communication Networks, Data Science, Web Technology<br/> and Applications, IoT, Deep Learning เป็นต้น</p>
+            <li>Dev Camp </li>
+            <li>C With ต้องสู้</li>
+            <li>Python Clinic</li>
+          </div>
+          <Image
+            src={pic}
+            priority
+            alt='logo'
+            width={470}
+          />
+        </div>
+
+
+      </div>
+      <div className='flex flex-col gap-20'>
+      {awards.map((data)=>(
+        <Activity activities={data.activities} image={data.image} quote={data.quote} key={data.key} detail={data.detail}/>
+       ))}
+       </div>
+    </main>
+  );
+}
