@@ -1,6 +1,6 @@
 
 import React from "react";
-export const awards = [
+export const about = [
   {
     key: "1",
     activities: "Cwith",
