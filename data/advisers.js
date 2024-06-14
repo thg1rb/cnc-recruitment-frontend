@@ -1,13 +1,13 @@
 import React from "react";
 export const advisers = [
     {
-        key:1,
+        key:"1",
         name: "ผศ.ดร. สุขุมาล กิติสิน",
         email: "sukumal.i@ku.th",
-        BS:"B.S. in Computer Science, Indiana University of Pennsylvania, PA,USA",
+        BS:"B.S. in Computer Science, Indiana University of Pennsylvania,USA",
         MS:"M.S. in Computer Science, University of Southern California, USA",
         Phd:"Ph.D. in Computer Science, University of Southern California, USA",
-        image: "./image/Sukumal.jpg",
+        image: "/image/Sukumal.jpg",
         reseach:[
             {
                 "name":  "โมบายแอปพลิเคชันเพื่อจัดการคีย์และถอดรหัสข้อมูล สำหรับอุปกรณ์ IoT" ,
@@ -33,13 +33,13 @@ export const advisers = [
     },
         
     {
-        key:2,
+        key:"2",
         name: "ผศ.ดร.อุษา สัมมาพันธ์",
         email: "fsciusa@ku.ac.th",
         BS:"B.S.E. in Computer Science and Engineering, University of Pennsylvania, USA",
         MS:"M.S.E. in Computer and Information Science, University of Pennsylvania, USA",
         Phd:"Ph.D. in Computer and Information Science, University of Pennsylvania, USA",
-        image: "./image/Usa.jpeg",
+        image: "/image/Usa.jpeg",
         reseach:[
             {
                 "name":  "Extracting UML class diagrams from Software requirements in Thai using NLP." ,
@@ -64,13 +64,13 @@ export const advisers = [
         ],
     },
     {
-        key:3,
+        key:"3",
         name: "ผศ.ดร.ชวลิต ศรีสถาพรพัฒน์",
         email: "Chavalit.S@ku.ac.th",
         BS:"B.Pharm, (Hons.) Chiangmai University, Thailand",
-        MS:["M.S. in Computer Science, Chulalongkorn University, Thailand","M.S. (Computer Science), University of Delaware, USA"],
+        MS: "M.S. (Computer Science), University of Delaware, USA",
         Phd:"Ph.D. in Computer Science,  University of Delaware, USA",
-        image: "./image/Chavalit.jpeg",
+        image: "/image/Chavalit.jpeg",
         reseach:[
             {
                 "name":  "The Word Land" ,
@@ -95,13 +95,13 @@ export const advisers = [
         ],
     },
     {
-        key:4,
+        key:"4",
         name: "ดร.เสฎฐวิทย์ เกิดผล",
         email: "sethavidh@gmail.com",
         BS:"B.S., Electrical Engineering, Chulalongkorn University, Bangkok, Thailand.",
         MS:"M.S., Electrical Engineering,University of Southern California, Los Angeles, CA.",
         Phd:"Ph.D., Computer Engineering,University of Southern California, Los Angeles, CA.",
-        image: "./image/Sethavidh.jpeg",
+        image: "/image/Sethavidh.jpeg",
         reseach:[
             {
                 "name":  "อุปกรณ์รดนำ้ต้นไม้อัตโนมัติโดยใช้เซ็นเซอร์วัดความชื้นในดิน" ,
