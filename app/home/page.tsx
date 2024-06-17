@@ -1,4 +1,3 @@
-'use client';
 import Image from 'next/image';
 import logo from '@/public/image/cnclogo.png';
 import pic from '@/public/image/pics.png';
