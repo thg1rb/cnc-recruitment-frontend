@@ -7,7 +7,7 @@ import type { Metadata } from 'next';
 import Providers from '@/redux/Provider';
 import Navbar from '@/components/layout/Navbar';
 import { ThemeProvider } from '@/components/theme-provider';
-import { Inter as FontSans } from 'next/font/google';
+import { Inter as FontSans, Prompt } from 'next/font/google';
 import { cn } from '@/lib/utils';
 import Footer from '@/components/layout/Footer';
 import {NextUIProvider} from "@nextui-org/system";
@@ -17,26 +17,26 @@ export const metadata: Metadata = {
   description: 'Research lab at Kasetsart University',
 };
 
-export const fontSans = FontSans({
-  subsets: ['latin'],
-  variable: '--font-sans',
+const prompt = Prompt({
+	weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
+	preload: true,
+	style: ['normal', 'italic'],
+	subsets: ['latin', 'latin-ext', 'thai'],
 });
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang='th'>
-        <body className={cn('font-sans antialiased', fontSans.variable)}>
-          <NextUIProvider>
-              <ThemeProvider
-                  attribute='class'
-                  defaultTheme='class'
-                  enableSystem
-                  disableTransitionOnChange
-                >
-                  <Navbar />
-                  <div className='px-[33px] sm:px-[56px] md:px-[100px] py-[5.8rem]'>{children}</div>
-              </ThemeProvider>
-          </NextUIProvider>
+      <body className={prompt.className}>
+        <ThemeProvider
+          attribute='class'
+          defaultTheme='class'
+          enableSystem
+          disableTransitionOnChange
+        >
+          <Navbar />
+          <div className='px-[33px] sm:px-[56px] md:px-[100px] py-[5.8rem]'>{children}</div>
+        </ThemeProvider>
       </body>
     </html>
   );
