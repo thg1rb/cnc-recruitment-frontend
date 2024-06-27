@@ -10,7 +10,7 @@ export const about = [
   },
   {
     key: "2",
-    activities: "Fun(d) com",
+    activities: "Fun(d) Com",
     quote: "สนุกสุด fun ไปกับวิชา fund com",
     detail: "กิจกรรมที่จะพาทบทวนเนื้อหา พูดคุย แลกเปลี่ยน และไขข้อสงสัย\nเกี่ยวกับวิชา fundamentals of computing",
     image: "/image/fundCom.png",

@@ -15,8 +15,8 @@ export default function AboutPage() {
           priority
           alt='logo'
         />
-        <h1>Communications, Integrated Systems </h1>
-        <h1>and Cloud Research Laboratory </h1>
+        <h1><span className='text-sky-500'>C</span>ommunications, i<span className='text-sky-500'>N</span>ntegrated Systems </h1>
+        <h1>and <span className='text-sky-500'>C</span>loud Research Laboratory </h1>
         <p className='text-balance '>ห้องปฏิบัติการและวิจัย CNC สังกัดภาควิชาวิทยาการคอมพิวเตอร์ <br/>คณะวิทยาศาสตร์ มหาวิทยาลัยเกษตรศาสตร์ บางเขน</p>
       </div>
       <div className='w-4/5'>
@@ -24,9 +24,9 @@ export default function AboutPage() {
           <div  className='flex flex-col gap-2 w-3/5'>
             <p className='text-sky-600 '>กิจกรรมและงานวิจัย</p>
             <h1>Activities & Research</h1>
-            <p>Communication Networks, Data Science, Web Technology<br/> and Applications, IoT, Deep Learning เป็นต้น</p>
-            <li>Dev Camp </li>
+            <p>Communication Networks, Data Science, Web Technology, Software engineer<br/> and Applications, IoT, Deep Learning เป็นต้น</p>
             <li>C With ต้องสู้</li>
+            <li>Fun(d) Com</li>
             <li>Python Clinic</li>
           </div>
           <Image

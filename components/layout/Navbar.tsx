@@ -47,36 +47,36 @@ export default function Navbar() {
       <NavigationMenu className='py-[10px] sm:px-[48px] md:px-[70px] px-[25px]'>
         <NavigationMenuList>
           <NavigationMenuItem className='flex items-center'>
-            <Link href='/'>
+            <Link href='/home'>
               <Image
-                src='/image/cncLogo.svg'
+                src='/image/cnclogo.png'
                 width={64}
-                height={47}
+                height={45}
                 priority
                 alt='logo'
               />
             </Link>
-            <Link
+            {/* <Link
               href='/'
               legacyBehavior
               passHref
             >
-              <NavigationMenuLink className='group inline-flex h-9 w-max items-center justify-center rounded-md px-3 pl-[10px] py-2 text-sm font-light transition-colors'>
+              <NavigationMenuLink className='group inline-flex h-9 w-max font-normal items-center justify-center rounded-md px-3 pl-[10px] py-2 text-sm transition-colors'>
                 CNC Lab
               </NavigationMenuLink>
-            </Link>
+            </Link> */}
           </NavigationMenuItem>
           <div className='hidden md:flex'>
             <NavigationMenuItem>
               <Link
-                href='/'
+                href='/home'
                 legacyBehavior
                 passHref
               >
                 <NavigationMenuLink className={navigationMenuTriggerStyle()}>Home</NavigationMenuLink>
               </Link>
             </NavigationMenuItem>
-            <NavigationMenuItem>
+            {/* <NavigationMenuItem>
               <Link
                 href='/'
                 legacyBehavior
@@ -84,49 +84,39 @@ export default function Navbar() {
               >
                 <NavigationMenuLink className={navigationMenuTriggerStyle()}>Threads</NavigationMenuLink>
               </Link>
+            </NavigationMenuItem> */}
+            <NavigationMenuItem>
+            <Link
+                href='/members'
+                legacyBehavior
+                passHref
+              >
+                <NavigationMenuLink className={navigationMenuTriggerStyle()}>Members</NavigationMenuLink>
+              </Link>
+
             </NavigationMenuItem>
             <NavigationMenuItem>
-              <NavigationMenuTrigger>About us</NavigationMenuTrigger>
-              <NavigationMenuContent>
-                <ul className='grid p-2 md:w-[200px] lg:w-[180px] lg:grid-cols-1'>
-                  {components.map((component) => (
-                    <ListItem
-                      key={component.title}
-                      title={component.title}
-                      href={component.href}
-                    ></ListItem>
-                  ))}
-                </ul>
-              </NavigationMenuContent>
+            <Link
+                href='/awards'
+                legacyBehavior
+                passHref
+              >
+                <NavigationMenuLink className={navigationMenuTriggerStyle()}>Awards</NavigationMenuLink>
+              </Link>
+            </NavigationMenuItem>
+            <NavigationMenuItem>
+            <Link
+                href='/contact'
+                legacyBehavior
+                passHref
+              >
+                <NavigationMenuLink className={navigationMenuTriggerStyle()}>Contact</NavigationMenuLink>
+              </Link>
+
             </NavigationMenuItem>
           </div>
         </NavigationMenuList>
-        <div className='hidden md:block'>
-          <NavigationMenuItem className='flex gap-2'>
-            <Button
-              asChild
-              variant={'outline'}
-            >
-              <Link href='/'>Sign In</Link>
-            </Button>
-            <Button asChild>
-              <Link href='/'>Sign Up</Link>
-            </Button>
-            <ModeToggle />
-          </NavigationMenuItem>
-        </div>
-        <div className='md:hidden'>
-          <NavigationMenuItem className='flex'>
-            <ModeToggle />
-            <Button
-              variant='ghost'
-              size='icon'
-              onClick={() => setIsOpen(!isOpen)}
-            >
-              {isOpen ? <Cross1Icon className='h-[1.2rem] w-[1.2rem]' /> : <HamburgerMenuIcon className='h-[1.2rem] w-[1.2rem]' />}
-            </Button>
-          </NavigationMenuItem>
-        </div>
+    
       </NavigationMenu>
       <NavigationMenu className='top-[58px] z-0'>{isOpen ? <NavbarSheet /> : <div></div>}</NavigationMenu>
     </div>
