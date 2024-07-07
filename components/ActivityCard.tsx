@@ -7,20 +7,21 @@ interface ActivityProp{
 }
 export  default function Activity({quote,activities,detail,image}:ActivityProp){
     return(
-        <div className='flex flex-col text-center  items-center  gap-3 '>
+        <div className='flex flex-col text-center items-center gap-3  '>
         <p className='text-sky-600 text-xl' >
         {quote}
         </p>
         <h1 className='text-5xl font-semibold h-fit'>{activities}</h1>
-        <p className='w-[564px] text-base p-0 mb-2 text-balance'>{detail}</p>
+        <p className='text-base px-10 mb-2 text-balance'>{detail}</p>
+        <div className='flex justify-center rounded-[8px]'>
         <Image
           src={image}
-          width={892}
-          height={472}
+          width={570}
+          height={400}
           priority
           alt='logo'
-          className=' rounded-[8px]'
         />
+        </div>
     </div>
     )
 }
