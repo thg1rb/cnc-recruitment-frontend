@@ -38,11 +38,6 @@ export default function AboutPage() {
         {/* </div> */}
         </div>
       </div>
-      <div className='flex flex-col gap-20'>
-      {about.map((data)=>(
-        <Activity activities={data.activities} image={data.image} quote={data.quote} key={data.key} detail={data.detail}/>
-       ))}
-       </div>
     </main>
   );
 }
