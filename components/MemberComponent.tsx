@@ -17,7 +17,7 @@ export default function MemberComponent({ image, name, position, memid }: Member
     return (
         <div 
             onClick={() => {router.push(`/members/${memid}`);}}
-            className="flex flex-col items-center object-cover lg:w-[12%] w-1/4 gap-2 hover:scale-105 transition-transform duration-300 ease-in-out cursor-pointer">
+            className="flex flex-col items-center object-cover w-[8rem] gap-2 hover:scale-105 transition-transform duration-300 ease-in-out cursor-pointer">
             <Image
                 src={image ? image : "/assets/images/rewardImage.png"}
                 width={5000} height={5000}
