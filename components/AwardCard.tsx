@@ -16,7 +16,7 @@ export default function AwardCard({name, description, image, date, id}: AwardPro
             href={`/awards/${id}`}
             className="flex flex-col justify-center items-center"
         >
-            <div className="md:flex w-[80%] lg:w-[50%] shadow-lg p-3 hover:scale-105 transition-transform duration-300 ease-in-out rounded-lg">
+            <div className="md:flex w-[80%] lg:w-[50%] shadow-[0_0px_50px_-10px_rgba(0,0,0,0.1)] p-3 hover:scale-105 transition-transform duration-300 ease-in-out rounded-lg">
                 <Image src={image}
                     width={5000} height={5000}
                     className="object-cover md:w-1/3 md-10 md:mr-10 rounded-lg"
