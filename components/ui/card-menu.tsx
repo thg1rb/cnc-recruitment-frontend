@@ -9,7 +9,7 @@ const AnnounceCard = () => {
     <div className='flex flex-col w-[340px] h-[360px] bg-white rounded-[10px] hover:shadow-[16px_8px_30px_-3px_rgba(0,0,0,0.11)]'>
       <div className=' basis-[215px]'>
         <Image
-          src={''}
+          src={''} 
           alt='Announce Card Picture'
           className=' bg-slate-200 h-[215px] rounded-t-[10px]'
         />

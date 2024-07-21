@@ -18,11 +18,12 @@ export default function AboutPage() {
         <p className='text-balance '>ห้องปฏิบัติการและวิจัย CNC สังกัดภาควิชาวิทยาการคอมพิวเตอร์ <br/>คณะวิทยาศาสตร์ มหาวิทยาลัยเกษตรศาสตร์ บางเขน</p>
       </div>
       <div className='w-4/5'>
-      <p className='text-sky-600 '>กิจกรรมและงานวิจัย</p>
-        <div className='flex  flex-col-reverse justify-center justify-items-center items-center md:flex-row ' >
+      {/* <div >  */}
+      <p className='text-sky-600 pb-5 '>กิจกรรมและงานวิจัย</p>
+        <div className='flex  flex-col-reverse justify-between justify-items-center  md:flex-row ' >
           <div  className='flex flex-col gap-2 w-3/5 ' >
             <h1>Activities & Research</h1>
-            <p>Communication Networks, Data Science, Web Technology, Software engineer<br/> and Applications, IoT, Deep Learning เป็นต้น</p>
+            <p>Communication Networks, Data Science, Web Technology, Software engineer and Applications, IoT, Deep Learning เป็นต้น</p>
             <li>C With ต้องสู้</li>
             <li>Fun(d) Com</li>
             <li>Python Clinic</li>
@@ -34,6 +35,7 @@ export default function AboutPage() {
             width={470}
           />
           </div>
+        {/* </div> */}
         </div>
       </div>
       <div className='flex flex-col gap-20'>
