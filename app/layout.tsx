@@ -1,9 +1,9 @@
-import * as React from "react";
+import * as React from 'react';
 
 import './globals.css';
 import '@radix-ui/themes/styles.css';
 import type { Metadata } from 'next';
-import Navbar from '@/components/layout/Navbar';
+import Navbar from '@/components/layout/navbar';
 import { ThemeProvider } from '@/components/theme-provider';
 import { Noto_Sans_Thai } from 'next/font/google';
 
@@ -13,13 +13,27 @@ export const metadata: Metadata = {
 };
 
 const notoSanThai = Noto_Sans_Thai({
-	weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
-	preload: true,
-	style: ['normal'],
-	subsets: ['latin', 'latin-ext', 'thai'],
+  weight: [
+    '100',
+    '200',
+    '300',
+    '400',
+    '500',
+    '600',
+    '700',
+    '800',
+    '900',
+  ],
+  preload: true,
+  style: ['normal'],
+  subsets: ['latin', 'latin-ext', 'thai'],
 });
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
     <html lang='th'>
       <body className={notoSanThai.className}>
@@ -30,7 +44,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           disableTransitionOnChange
         >
           <Navbar />
-          <div className='px-[33px] sm:px-[56px] md:px-[100px] py-[5.8rem]'>{children}</div>
+          <div className='px-[33px] sm:px-[56px] md:px-[100px] py-[5.8rem]'>
+            {children}
+          </div>
         </ThemeProvider>
       </body>
     </html>

@@ -2,7 +2,7 @@
 
 import React from "react";
 
-import MemberComponent from '@/components/MemberComponent';
+import MemberComponent from '@/components/member-component';
 import DropdownSelecMembers from '@/components/ui/member-dropdown';
 import {Button} from "@nextui-org/react";
 
