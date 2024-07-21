@@ -1,4 +1,8 @@
 import Image from 'next/image';
+import React from "react";
+import {Link} from "@nextui-org/react";
+
+
 interface AdviserProp{
     name:string,
     email:string
@@ -12,7 +16,10 @@ interface AdviserProp{
 export  default function Adviser({name,email,BS,MS,Phd,image}:AdviserProp){
     return(
         <div>
-            <h1 className='text-center '>{name}</h1>
+            <div className=''>
+                <Link href="/members" underline="always">Back</Link>
+                <h1 className='text-center '>{name}</h1>
+            </div>
             <h2 className='text-center pt-5'>อาจารย์ที่ปรึกษา</h2>
             <div className='flex justify-center pt-14'>
             <div className="grid grid-cols-2 gap-28 justify-items-center">
