@@ -42,7 +42,7 @@ jobs:
         run: |
           VERSION=${{ env.VERSION }}
           COMMIT_SHA=$(git rev-parse --short HEAD)
-          docker build -t ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:${VERSION} -t ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:${VERSION}-${COMMIT_SHA} -t ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:latest .
+          docker build -t ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:${VERSION} -t ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:latest .
 
       - name: Push Docker image
         run: |
@@ -70,9 +70,10 @@ jobs:
           port: ${{ secrets.SSH_PORT }}
           script: |
             VERSION=${{ env.VERSION }}
-            docker pull ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:${VERSION}
+            echo "VERSION=${VERSION}"
+            docker pull ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:latest
             docker stop cnc-web-frontend || true
             docker rm cnc-web-frontend || true
-            docker run -d -p 3000:3000 --name cnc-web-frontend graphzc/cnc-web-frontend:latest
+            docker run -d -p 3000:3000 --name cnc-web-frontend ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:latest
 
       
