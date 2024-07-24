@@ -57,8 +57,12 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Get version from environment
-        run: echo "VERSION=${{ env.VERSION }}"
+      - name: Get version from commit
+        id: get-version
+        run: |
+          VERSION=$(git log -1 --pretty=%B | grep -oP "(?<=release/)[0-9]+\.[0-9]+\.[0-9]+")
+          echo "VERSION=${VERSION}"
+          echo "VERSION=${VERSION}" >> $GITHUB_ENV
 
       - name: Deploy to server
         uses: appleboy/ssh-action@v0.1.3
@@ -70,9 +74,9 @@ jobs:
           script: |
             VERSION=${{ env.VERSION }}
             echo "VERSION=${VERSION}"
-            docker pull ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:latest
+            docker pull ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:${VERSION}
             docker stop cnc-web-frontend || true
             docker rm cnc-web-frontend || true
-            docker run -d -p 3000:3000 --name cnc-web-frontend ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:latest
+            docker run -d -p 3000:3000 --name cnc-web-frontend ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:${VERSION}
 
       
