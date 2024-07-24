@@ -33,7 +33,7 @@ jobs:
           echo "VERSION=${VERSION}" >> $GITHUB_ENV
 
       - name: Log in to Docker Hub
-        uses: docker/login-action@v2
+        uses: docker/login-action@v3
         with:
           username: ${{ secrets.DOCKER_USERNAME }}
           password: ${{ secrets.DOCKER_PASSWORD }}
@@ -73,6 +73,6 @@ jobs:
             docker pull ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:${VERSION}
             docker stop cnc-web-frontend || true
             docker rm cnc-web-frontend || true
-            docker run -d -p 3000:3000 --name cnc-web-frontend ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:${VERSION}
+            docker run -d -p 3000:3000 --name cnc-web-frontend graphzc/cnc-web-frontend:latest
 
       
