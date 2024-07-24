@@ -49,7 +49,6 @@ jobs:
           VERSION=${{ env.VERSION }}
           COMMIT_SHA=$(git rev-parse --short HEAD)
           docker push ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:${VERSION}
-          docker push ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:${VERSION}-${COMMIT_SHA}
           docker push ${{ secrets.DOCKER_USERNAME }}/cnc-web-frontend:latest
   deploy:
     needs: build
