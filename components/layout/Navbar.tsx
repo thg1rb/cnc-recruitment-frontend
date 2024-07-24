@@ -95,7 +95,7 @@ export default function Navbar() {
               </Link>
 
             </NavigationMenuItem> */}
-            <NavigationMenuItem>
+            {/* <NavigationMenuItem>
             <Link
                 href='/awards'
                 legacyBehavior
@@ -103,7 +103,7 @@ export default function Navbar() {
               >
                 <NavigationMenuLink className={navigationMenuTriggerStyle()}>Awards</NavigationMenuLink>
               </Link>
-            </NavigationMenuItem>
+            </NavigationMenuItem> */}
             <NavigationMenuItem>
             <Link
                 href='/contact'
