@@ -1,0 +1,16 @@
+name: 'cnc-web-frontend deploy'
+on:
+  push:
+    branches: [main]
+jobs:
+  build:
+    runs-on: [self-hosted, linux, x64]
+    steps:
+      - name: 'Checkout'
+        uses: actions/checkout@v4
+
+      - name: 'Install dependencies'
+        run: npm ci
+      
+      - name: 'Build'
+        run: npm run build
