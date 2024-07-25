@@ -39,7 +39,7 @@ export default function AboutPage() {
             <h1>Activities & Research</h1>
             <p>
               Communication Networks, Data Science, Web
-              Technology, Software engineer and
+              Technology, Software Engineer and
               Applications, IoT, Deep Learning เป็นต้น
             </p>
             <li>C With ต้องสู้</li>
