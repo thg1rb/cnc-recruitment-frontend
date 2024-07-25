@@ -16,7 +16,7 @@ export default function AboutPage() {
         <h1>
           <span className='text-sky-500'>C</span>
           ommunications, i
-          <span className='text-sky-500'>N</span>ntegrated
+          <span className='text-sky-500'>N</span>tegrated
           Systems{' '}
         </h1>
         <h1>
