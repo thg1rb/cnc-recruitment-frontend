@@ -31,10 +31,7 @@ export default function AboutPage() {
       </div>
       <div className='w-4/5'>
         {/* <div >  */}
-        <p className='text-sky-600 pb-5 '>
-          กิจกรรมและงานวิจัย
-        </p>
-        <div className='flex  flex-col-reverse justify-between justify-items-center  md:flex-row '>
+        <div className='flex  flex-col-reverse justify-between justify-items-center  md:flex-row pt-5'>
           <div className='flex flex-col gap-2 w-3/5 '>
             <h1>Activities & Research</h1>
             <p>
