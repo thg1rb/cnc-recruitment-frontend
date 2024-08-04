@@ -4,10 +4,13 @@ export const advisers = [
         key:"1",
         name: "ผศ.ดร. สุขุมาล กิติสิน",
         email: "sukumal.i@ku.th",
+        status: "อาจารย์ที่ปรึกษา",
         BS:"B.S. in Computer Science, Indiana University of Pennsylvania,USA",
         MS:"M.S. in Computer Science, University of Southern California, USA",
         Phd:"Ph.D. in Computer Science, University of Southern California, USA",
         image: "/image/Sukumal.jpg",
+        topic_1: "Education",
+        topic_2: "Research",
         reseach:[
             {
                 "name":  "โมบายแอปพลิเคชันเพื่อจัดการคีย์และถอดรหัสข้อมูล สำหรับอุปกรณ์ IoT" ,
@@ -36,10 +39,13 @@ export const advisers = [
         key:"2",
         name: "ผศ.ดร.อุษา สัมมาพันธ์",
         email: "fsciusa@ku.ac.th",
+        status: "อาจารย์ที่ปรึกษา",
         BS:"B.S.E. in Computer Science and Engineering, University of Pennsylvania, USA",
         MS:"M.S.E. in Computer and Information Science, University of Pennsylvania, USA",
         Phd:"Ph.D. in Computer and Information Science, University of Pennsylvania, USA",
         image: "/image/Usa.jpeg",
+        topic_1: "Education",
+        topic_2: "Research",
         reseach:[
             {
                 "name":  "Extracting UML class diagrams from Software requirements in Thai using NLP." ,
@@ -67,10 +73,13 @@ export const advisers = [
         key:"3",
         name: "ผศ.ดร.ชวลิต ศรีสถาพรพัฒน์",
         email: "Chavalit.S@ku.ac.th",
+        status: "อาจารย์ที่ปรึกษา",
         BS:"B.Pharm, (Hons.) Chiangmai University, Thailand",
         MS: "M.S. (Computer Science), University of Delaware, USA",
         Phd:"Ph.D. in Computer Science,  University of Delaware, USA",
         image: "/image/Chavalit.jpeg",
+        topic_1: "Education",
+        topic_2: "Research",
         reseach:[
             {
                 "name":  "The Word Land" ,
@@ -98,10 +107,13 @@ export const advisers = [
         key:"4",
         name: "ดร.เสฎฐวิทย์ เกิดผล",
         email: "sethavidh@gmail.com",
+        status: "อาจารย์ที่ปรึกษา",
         BS:"B.S., Electrical Engineering, Chulalongkorn University, Bangkok, Thailand.",
         MS:"M.S., Electrical Engineering,University of Southern California, Los Angeles, CA.",
         Phd:"Ph.D., Computer Engineering,University of Southern California, Los Angeles, CA.",
         image: "/image/Sethavidh.jpeg",
+        topic_1: "Education",
+        topic_2: "Research",
         reseach:[
             {
                 "name":  "อุปกรณ์รดนำ้ต้นไม้อัตโนมัติโดยใช้เซ็นเซอร์วัดความชื้นในดิน" ,
