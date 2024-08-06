@@ -7,19 +7,26 @@ import { Link } from '@nextui-org/react';
 interface AdviserProp {
   name: string;
   email: string;
+  status: string;
   BS: string;
   MS: string;
   Phd: string;
   image: string;
+  topic_1: string;
+  topic_2: string;
 }
 
 export default function Adviser({
   name,
   email,
+  status,
   BS,
   MS,
   Phd,
   image,
+  topic_1,
+  topic_2,
+  
 }: AdviserProp) {
   return (
     <div>
@@ -30,9 +37,9 @@ export default function Adviser({
         >
           Back
         </Link>
-        <h1 className='text-center '>{name}</h1>
+        <h1 className='text-center'>{name}</h1>
       </div>
-      <h2 className='text-center pt-5'>อาจารย์ที่ปรึกษา</h2>
+      <h2 className='text-center pt-5'>{status}</h2>
       <div className='flex justify-center pt-14'>
         <div className='grid grid-cols-2 gap-28 justify-items-center'>
           <div className='place-content-center'>
@@ -53,20 +60,13 @@ export default function Adviser({
           </div>
           <div>
             <div>
-              <p className='text-sky-600 text-s'>
-                {' '}
-                ประวัติการศึกษา{' '}
-              </p>
-              <h2 className='font-bold'>Education</h2>
+              <h2 className='font-bold'>{topic_1}</h2>
               <div className='pt-5'>
                 <p>- {BS}</p>
                 <p>- {MS}</p>
                 <p>- {Phd}</p>
               </div>
-              <p className='text-sky-600 text-s pt-10'>
-                งานวิจัย
-              </p>
-              <h2 className='font-bold'>Research</h2>
+              <h2 className='font-bold pt-14'>{topic_2}</h2>
               <div className='pt-5'>
                 <p>- {BS}</p>
                 <p>- {MS}</p>

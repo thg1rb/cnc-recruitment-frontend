@@ -13,9 +13,12 @@ export default function Member() {
           name={adviser.name}
           image={adviser.image}
           email={adviser.email}
+          status={adviser.status}
           BS={adviser.BS}
           MS={adviser.MS}
           Phd={adviser.Phd}
+          topic_1={adviser.topic_1}
+          topic_2={adviser.topic_2}
         />
       )}
     </div>
