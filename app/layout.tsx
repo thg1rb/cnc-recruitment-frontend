@@ -5,6 +5,7 @@ import '@radix-ui/themes/styles.css';
 import type { Metadata } from 'next';
 import { ThemeProvider } from '@/components/theme-provider';
 import { Noto_Sans_Thai } from 'next/font/google';
+import QueryClientProvider from '@/lib/react-query/QueryClientProvider';
 
 export const metadata: Metadata = {
   title: 'CNC Lab',
@@ -26,6 +27,7 @@ export default function RootLayout({
   return (
     <html lang='th'>
       <body className={notoSanThai.className}>
+        <QueryClientProvider>
         <ThemeProvider
           attribute='class'
           defaultTheme='class'
@@ -34,6 +36,7 @@ export default function RootLayout({
         >
           {children}
         </ThemeProvider>
+        </QueryClientProvider>
       </body>
     </html>
   );
