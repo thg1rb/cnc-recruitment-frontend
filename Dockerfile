@@ -1,18 +1,30 @@
-FROM node:20-alpine AS builder
-WORKDIR /cnc-front
+FROM node:22.13.1-alpine AS base
 
-COPY package.json package-lock.json ./
-RUN npm ci
-COPY . .
-RUN npm run build
+ENV PNPM_HOME="/pnpm"
+ENV PATH="$PNPM_HOME:$PATH"
+RUN npm install -g pnpm
 
-FROM node:20-alpine AS runner
-WORKDIR /cnc-front
-COPY --from=builder /cnc-front/package.json .
-COPY --from=builder /cnc-front/package-lock.json .
-COPY --from=builder /cnc-front/next.config.js ./
-COPY --from=builder /cnc-front/public ./public
-COPY --from=builder /cnc-front/.next/standalone ./
-COPY --from=builder /cnc-front/.next/static ./.next/static
-EXPOSE 3000
-ENTRYPOINT ["npm", "run", "start-prod"]
+COPY . /app
+WORKDIR /app
+
+FROM base AS prod-deps
+RUN --mount=type=cache,id=pnpm,target=/pnpm/store pnpm install --prod --frozen-lockfile
+
+FROM base AS build
+RUN --mount=type=cache,id=pnpm,target=/pnpm/store pnpm install --frozen-lockfile
+RUN pnpm build
+
+FROM base
+ENV NODE_ENV=production
+COPY --from=prod-deps /app/node_modules /app/node_modules
+COPY --from=build /app/.next/standalone /app/
+COPY --from=build /app/.next/static /app/.next/static
+COPY --from=build /app/public /app/public
+COPY --from=build /app/next.config.ts /app/next.config.ts
+COPY --from=build /app/package.json /app/package.json
+
+ENV PORT=3000
+
+EXPOSE $PORT
+
+CMD [ "pnpm", "start-prod" ]
