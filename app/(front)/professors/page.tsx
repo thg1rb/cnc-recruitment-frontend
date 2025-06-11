@@ -1,0 +1,28 @@
+import Image from 'next/image';
+import Professor from '@/components/professor-card';
+import { professorsData } from '@/app/(front)/professors/data';
+
+export default function ProfessorPage() {
+  return (
+    <main className='flex flex-col justify-start items-center gap-20'>
+      <div className='flex flex-col justify-start justify-items-start items-start text-center gap-5 '>
+        <h1 className='text-5xl font-bold text-[#00A3F7]'>
+          <span className='text-black'>อาจารย์ และบุคลากรใน </span>
+          <span className='text-[#00A3F7]'>CNC </span>
+        </h1>
+
+        <div className='grid grid-cols-3 gap-8 px-4 pb-10'>
+            {professorsData.map((professor) => (
+              <Professor
+                key={professor.id}
+                image={professor.image}
+                name={professor.name}
+                email={professor.email}
+                id={professor.id}
+              />
+            ))}
+          </div>
+      </div>
+    </main>
+  );
+}
