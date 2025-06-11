@@ -10,6 +10,8 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@heroui/card": "^2.2.20",
+    "@heroui/react": "^2.7.10",
     "@tanstack/react-query": "^5.56.2",
     "axios": "^1.7.7",
     "next": "~14.2.3",
