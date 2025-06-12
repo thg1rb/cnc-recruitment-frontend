@@ -73,7 +73,25 @@ export default function Navbar() {
                 legacyBehavior
                 passHref
               >
-                <NavigationMenuLink className={navigationMenuTriggerStyle()}>Home</NavigationMenuLink>
+                <NavigationMenuLink className={navigationMenuTriggerStyle()}>เกี่ยวกับเรา</NavigationMenuLink>
+              </Link>
+            </NavigationMenuItem>
+            <NavigationMenuItem>
+              <Link
+                href='/home'
+                legacyBehavior
+                passHref
+              >
+                <NavigationMenuLink className={navigationMenuTriggerStyle()}>ผลงานเกี่ยวกับเรา</NavigationMenuLink>
+              </Link>
+            </NavigationMenuItem>
+            <NavigationMenuItem>
+              <Link
+                href='/home'
+                legacyBehavior
+                passHref
+              >
+                <NavigationMenuLink className={navigationMenuTriggerStyle()}>อาจารย์ประจำห้องปฏิบัติการ</NavigationMenuLink>
               </Link>
             </NavigationMenuItem>
             {/* <NavigationMenuItem>
@@ -104,7 +122,7 @@ export default function Navbar() {
                 <NavigationMenuLink className={navigationMenuTriggerStyle()}>Awards</NavigationMenuLink>
               </Link>
             </NavigationMenuItem> */}
-            <NavigationMenuItem>
+            {/* <NavigationMenuItem>
             <Link
                 href='/contact'
                 legacyBehavior
@@ -113,7 +131,7 @@ export default function Navbar() {
                 <NavigationMenuLink className={navigationMenuTriggerStyle()}>Contact</NavigationMenuLink>
               </Link>
 
-            </NavigationMenuItem>
+            </NavigationMenuItem> */}
           </div>
         </NavigationMenuList>
     
