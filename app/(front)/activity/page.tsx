@@ -3,66 +3,7 @@ import ActivityList from '@/components/activity/activity-list';
 import ImageSlider from '@/components/activity/ImageSlider';
 import Footer from '@/components/layout/footer';
 import Image from 'next/image';
-
-const conferenceActivities = [
-  {
-    title: 'IPv6 Certification Workshop Thailand',
-    date: '30/05/2568',
-    img: '/image/activity/activity1.jpg',
-  },
-  {
-    title: 'BKKIX Peering Forum 2025',
-    date: '22/05/2025',
-    img: '/image/activity/activity1.jpg',
-  },
-  {
-    title: 'Workshop Internet Censorship Measurement',
-    date: '21/05/2556',
-    img: '/image/activity/activity1.jpg',
-  },
-];
-
-const competitionActivities = [
-  {
-    title: 'IPv6 Certification Workshop Thailand',
-    date: '30/05/2568',
-    img: '/image/activity/activity1.jpg',
-  },
-  {
-    title: 'BKKIX Peering Forum 2025',
-    date: '22/05/2025',
-    img: '/image/activity/activity1.jpg',
-  },
-  {
-    title: 'Workshop Internet Censorship Measurement',
-    date: '21/05/2556',
-    img: '/image/activity/activity1.jpg',
-  },
-];
-
-const sessionActivities = [
-  {
-    title: 'IPv6 Certification Workshop Thailand',
-    date: '30/05/2568',
-    img: '/image/activity/activity1.jpg',
-  },
-  {
-    title: 'BKKIX Peering Forum 2025',
-    date: '22/05/2025',
-    img: '/image/activity/activity1.jpg',
-  },
-  {
-    title: 'Workshop Internet Censorship Measurement',
-    date: '21/05/2556',
-    img: '/image/activity/activity1.jpg',
-  },
-];
-
-const allActivities = [
-  ...conferenceActivities,
-  ...competitionActivities,
-  ...sessionActivities,
-];
+import { conferenceActivities, competitionActivities, sessionActivities, allActivities } from '@/data/activities'
 
 export default function ActivityPage() {
   return (
@@ -72,7 +13,7 @@ export default function ActivityPage() {
           <p className='text-[40px] lg:text-[60px] text-center lg:text-left font-bold'>
             ผลงานและกิจกรรมของพวกเรา <span className='text-blue-400'>CNC</span>
           </p>
-          <ImageSlider />
+          <ImageSlider sliderDataArray={allActivities} />
         </div>
         <ActivityList
           title={'งานประชุมและกิจกรรมระดับนานาชาติ'}

@@ -16,7 +16,7 @@ export default function ImageSlider({ sliderDataArray }: { sliderDataArray: Acti
     >
       {sliderDataArray.map((element: ActivityMore, index: number) => (
         <div className="w-full h-[500px] flex-shrink-0 relative " key={index}>
-          <Image src={element.img} className="object-cover " fill alt={element.title} />
+          <Image src={element.image} className="object-cover " fill alt={element.title} />
         </div>
       ))}
     </div>

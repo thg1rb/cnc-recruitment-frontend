@@ -8,10 +8,10 @@ import { useParams } from "next/navigation";
 
 export default function AcitivityMorePage() {
   const sliderDataArray: ActivityMore[] = [
-    { img: "/image/activity-more/ACM_1.jpg", title: "ACM SIGCOMM 2023 Conference (SEA)", date: "13 กันยายน 2566" },
-    { img: "/image/activity-more/BKKNIX_1.jpg", title: "BKKNIX Peering Forum 2025", date: "22 พฤษภาคม 2568" },
-    { img: "/image/activity-more/WICM_1.jpg", title: "Workshop Internet Cencorship Measurement", date: "21 พฤษภาคม 2568" },
-    { img: "/image/activity-more/IPV6_1.jpg", title: "IPv6 Certification Workshop Thailand", date: "30 พฤษภาคม 2568" },
+    { image: "/image/activity-more/ACM_1.jpg", title: "ACM SIGCOMM 2023 Conference (SEA)", date: "13 กันยายน 2566" },
+    { image: "/image/activity-more/BKKNIX_1.jpg", title: "BKKNIX Peering Forum 2025", date: "22 พฤษภาคม 2568" },
+    { image: "/image/activity-more/WICM_1.jpg", title: "Workshop Internet Cencorship Measurement", date: "21 พฤษภาคม 2568" },
+    { image: "/image/activity-more/IPV6_1.jpg", title: "IPv6 Certification Workshop Thailand", date: "30 พฤษภาคม 2568" },
 
   ]
   const params = useParams()

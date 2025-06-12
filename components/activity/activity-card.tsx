@@ -3,14 +3,13 @@
 import { Card, Image } from '@nextui-org/react';
 import ScaleUpIcon from './activity-icon';
 import React, { useState } from 'react';
-import Link from 'next/link';
 
 interface ActivityCardProps {
   index: number;
   item: {
     title: string;
     date: string;
-    img: string;
+    image: string;
   };
 }
 
@@ -28,7 +27,7 @@ export default function ActivityCard({ index, item }: ActivityCardProps) {
         <Image
           alt={item.title}
           className='w-full rounded-xl object-cover h-[200px]'
-          src={item.img}
+          src={item.image}
           width='100%'
         />
       </div>

@@ -8,7 +8,7 @@ interface ActivityListProps {
   activities: {
     title: string;
     date: string;
-    img: string;
+    image: string;
   }[];
 }
 
