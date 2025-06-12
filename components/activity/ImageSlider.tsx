@@ -2,26 +2,21 @@
 import Image from "next/image";
 import { ArrowLeft, ArrowRight } from "../icon";
 import { useState } from "react";
+import { ActivityMore } from "@/type/ActivityMore";
 
-export interface SliderDataArray {
-  image: string,
-  title: string,
-  date: string,
-}
-
-export default function ImageSlider({sliderDataArray} : {sliderDataArray: SliderDataArray[]}) {
+export default function ImageSlider({ sliderDataArray }: { sliderDataArray: ActivityMore[] }) {
 
   const [currentImageIndex, setCurrentImageIndex] = useState(0)
   const nextImage = () => setCurrentImageIndex((prev) => (prev + 1))
   const prevImage = () => setCurrentImageIndex((prev) => (prev - 1))
 
-  return <div className="relative rounded-[16px] overflow-hidden z-20">
+  return <div className="relative rounded-[16px] overflow-hidden z-20 mb-[64px]">
     <div className="flex transition-transform ease-in-out duration-500"
       style={{ transform: `translateX(-${currentImageIndex * 100}%)` }}
     >
-      {sliderDataArray.map((element: SliderDataArray, index: number) => (
+      {sliderDataArray.map((element: ActivityMore, index: number) => (
         <div className="w-full h-[500px] flex-shrink-0 relative " key={index}>
-          <Image src={`/image/activity-more/${element.image}`} className="object-cover " fill alt={element.title} />
+          <Image src={element.img} className="object-cover " fill alt={element.title} />
         </div>
       ))}
     </div>
