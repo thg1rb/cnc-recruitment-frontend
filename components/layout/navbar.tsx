@@ -78,7 +78,7 @@ export default function Navbar() {
             </NavigationMenuItem>
             <NavigationMenuItem>
               <Link
-                href='/home'
+                href='/activity'
                 legacyBehavior
                 passHref
               >

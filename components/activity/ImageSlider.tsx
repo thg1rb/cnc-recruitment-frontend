@@ -32,12 +32,12 @@ export default function ImageSlider() {
         </div>
       ))}
     </div>
-    <div className="flex justify-between absolute left-0 right-0 bottom-0 text-white backdrop-blur-lg bg-black/50 py-[16px] px-[32px] z-50" >
+    <div className="flex flex-col lg:flex-row gap-y-2 justify-between absolute left-0 right-0 bottom-0 text-white backdrop-blur-lg bg-black/50 py-[16px] px-[32px] z-50" >
       <div className="flex-col">
-        <p className="text-[20px] font-[600]">{sliderDataArray[currentImageIndex].title}</p>
-        <p className="text-[16px] font-[400]">{sliderDataArray[currentImageIndex].date}</p>
+        <p className="text-[16px] lg:text-[20px] text-center lg:text-left font-[600]">{sliderDataArray[currentImageIndex].title}</p>
+        <p className="text-[12px] lg:text-[16px] text-center lg:text-left font-[400]">{sliderDataArray[currentImageIndex].date}</p>
       </div>
-      <button className=" border-white border-2 py-[11px] px-[22px] rounded-full hover:bg-white hover:text-black transition-all">
+      <button className="text-[12px] lg:text-[16px] border-white border-2 py-[11px] px-[22px] rounded-full hover:bg-white hover:text-black transition-all">
         ดูรายละเอียด
       </button>
     </div>

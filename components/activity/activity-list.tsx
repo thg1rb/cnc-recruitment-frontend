@@ -27,6 +27,7 @@ export default function ActivityList({ title, activities }: ActivityListProps) {
           }`}
           onClick={() => {
             setIsClicked(true);
+
             setTimeout(() => setIsClicked(false), 1000);
           }}
         >
