@@ -4,7 +4,6 @@ import React, { useState } from 'react';
 import ActivityCard from './activity-card';
 import { ActivityMore } from '@/type/ActivityMore';
 
-
 export default function ActivityListMore({ activities }: { activities: ActivityMore[] }) {
   return (
     <div className='flex flex-wrap'>

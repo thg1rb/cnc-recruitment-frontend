@@ -1,17 +1,9 @@
 'use client';
 
 import { Card, Image } from '@nextui-org/react';
-import ScaleUpIcon from './activity-icon';
+import ScaleUpIcon from '../icon';
 import React, { useState } from 'react';
-
-interface ActivityCardProps {
-  index: number;
-  item: {
-    title: string;
-    date: string;
-    image: string;
-  };
-}
+import { ActivityCardProps } from '@/type/Activity';
 
 export default function ActivityCard({ index, item }: ActivityCardProps) {
   const [isHovered, setIsHovered] = useState(false);

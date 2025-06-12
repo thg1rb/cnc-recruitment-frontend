@@ -2,15 +2,7 @@
 
 import React, { useState } from 'react';
 import ActivityCard from './activity-card';
-
-interface ActivityListProps {
-  title: string;
-  activities: {
-    title: string;
-    date: string;
-    image: string;
-  }[];
-}
+import { ActivityListProps } from '@/type/Activity';
 
 export default function ActivityList({ title, activities }: ActivityListProps) {
   const [isClicked, setIsClicked] = useState(false);
