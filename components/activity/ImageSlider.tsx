@@ -22,7 +22,7 @@ export default function ImageSlider() {
   const nextImage = () => setCurrentImageIndex((prev) => (prev + 1))
   const prevImage = () => setCurrentImageIndex((prev) => (prev - 1))
 
-  return <div className="relative rounded-[16px] overflow-hidden">
+  return <div className="relative rounded-[16px] overflow-hidden z-20">
     <div className="flex transition-transform ease-in-out duration-500"
       style={{ transform: `translateX(-${currentImageIndex * 100}%)` }}
     >
