@@ -3,20 +3,13 @@ import Image from "next/image";
 import { ArrowLeft, ArrowRight } from "../icon";
 import { useState } from "react";
 
-interface SliderDataArray {
+export interface SliderDataArray {
   image: string,
   title: string,
   date: string,
 }
 
-export default function ImageSlider() {
-  const sliderDataArray: SliderDataArray[] = [
-    { image: "ACM_1.jpg", title: "ACM SIGCOMM 2023 Conference (SEA)", date: "13 กันยายน 2566" },
-    { image: "BKKNIX_1.jpg", title: "BKKNIX Peering Forum 2025", date: "22 พฤษภาคม 2568" },
-    { image: "WICM_1.jpg", title: "Workshop Internet Cencorship Measurement", date: "21 พฤษภาคม 2568" },
-    { image: "IPV6_1.jpg", title: "IPv6 Certification Workshop Thailand", date: "30 พฤษภาคม 2568" },
-
-  ]
+export default function ImageSlider({sliderDataArray} : {sliderDataArray: SliderDataArray[]}) {
 
   const [currentImageIndex, setCurrentImageIndex] = useState(0)
   const nextImage = () => setCurrentImageIndex((prev) => (prev + 1))
