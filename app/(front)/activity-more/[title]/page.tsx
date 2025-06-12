@@ -2,6 +2,7 @@
 import ActivityListMore from "@/components/activity/activity-list-more";
 import ImageSlider from "@/components/activity/ImageSlider";
 import { BackIcon } from "@/components/icon";
+import Footer from "@/components/layout/footer";
 import { ActivityMore } from "@/type/ActivityMore";
 import Image from "next/image";
 import { useParams } from "next/navigation";
@@ -28,6 +29,7 @@ export default function AcitivityMorePage() {
           <ImageSlider sliderDataArray={sliderDataArray} />
           <ActivityListMore activities={sliderDataArray} />
         </div>
+        <Footer />
       </div>
       <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={500} height={269} className="z-0 absolute -left-[150px] top-[307px] animate-floatX" />
       <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={288} height={155} className="z-0 absolute left-[173px] top-[62px] animate-floatX" />
