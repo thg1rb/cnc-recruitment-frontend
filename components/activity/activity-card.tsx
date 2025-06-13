@@ -14,7 +14,6 @@ export default function ActivityCard({ index, activity, setUpActivity, togglePop
       key={index}
       onMouseEnter={() => setIsCardHovered(true)}
       onMouseLeave={() => setIsCardHovered(false)}
-      onClick={() => console.log("Hello")}
       className='rounded-lg cursor-pointer overflow-hidden hover:shadow-md transition-all hover:scale-95'
     >
       <div className='p-0'>

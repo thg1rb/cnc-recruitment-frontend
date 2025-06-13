@@ -14,7 +14,7 @@ import { Activity } from '@/type/ActivityMore';
 import AcitvityPopup from '@/components/activity/activity-popup';
 
 export default function ActivityPage() {
-  const [isPopupOpen, setIsPopupOpen] = useState(false)
+  const [isPopupOpen, setIsPopupOpen] = useState<boolean>(false)
   const [activity, setActivity] = useState<Activity | null>(null)
 
   const setUpActivity = (value: Activity) => {

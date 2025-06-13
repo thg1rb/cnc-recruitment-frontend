@@ -1,8 +1,11 @@
 import { Activity } from "@/type/ActivityMore";
 import { MinimizeIcon } from "../icon";
 import Image from "next/image";
+import { useState } from "react";
 
 export default function AcitvityPopup({ activity, togglePopup, isPopupOpen }: { activity: Activity | null, togglePopup: () => void, isPopupOpen: boolean }) {
+  const [isHoveredIcon, setIsHoveredIcon] = useState<boolean>(false);
+
   return <>
     {activity === null ? <div></div> :
       <div className={`transition-all  fixed left-0 right-0 top-0 bottom-0 bg-black/50 z-50 flex justify-center items-center ${isPopupOpen ? "opacity-100" : "opacity-0 pointer-events-none"}`} onClick={() => {
@@ -11,10 +14,10 @@ export default function AcitvityPopup({ activity, togglePopup, isPopupOpen }: { 
         <div className={`flex flex-col gap-5 transition-all p-8 rounded-[16px] w-full max-w-[1032px] h-[688px] bg-white ${isPopupOpen ? "scale-100" : "scale-90"}`} onClick={(e) => e.stopPropagation()}>
           <div className="flex justify-between items-center">
             <p className="text-[20px] font-[500]">{activity.title}</p>
-            <button className="hover:scale-90 transition-all" onClick={() => {
+            <button className="hover:scale-90 transition-all" onMouseEnter={() => setIsHoveredIcon(true)} onMouseLeave={() => setIsHoveredIcon(false)} onClick={() => {
               togglePopup()
             }}>
-              <MinimizeIcon />
+              <MinimizeIcon isHovered={isHoveredIcon} />
             </button>
           </div>
           <div className="max-w-[984px] relative h-[474px] rounded-[16px] overflow-hidden">
@@ -27,7 +30,7 @@ export default function AcitvityPopup({ activity, togglePopup, isPopupOpen }: { 
             </div>
             <div className="flex flex-col flex-1">
               <p className="font-[600] text-[20px]">รายละเอียด</p>
-              <p className="font-[400] text-[16px]">temp</p>
+              <p className="font-[400] text-[16px]">{activity.desc}</p>
             </div>
           </div>
         </div>
