@@ -19,7 +19,7 @@ export default function AcitivityMorePage() {
   const title = decodeURIComponent(Array.isArray(params.title) ? params.title[0] : params.title)
   return <>
     <div className="h-full w-full relative overflow-hidden pt-[5.8rem]">
-      <div className="max-w-[1032px] mx-auto overflow-x-hidden ">
+      <div className="max-w-[1092px] mx-auto overflow-x-hidden px-[30px]">
         <div className="z-10 relative">
           <p className="text-[64px] font-bold ">ผลงาน/กิจกรรมพวกเรา <span className="text-[#00A3F7]">CNC</span></p>
           <div className="flex gap-[24px] items-center mb-[32px] z-10">
