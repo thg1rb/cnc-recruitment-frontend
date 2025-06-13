@@ -35,7 +35,7 @@ export default function AcitivityMorePage() {
   return (
     <>
       <div className='h-full w-full relative overflow-hidden pt-[5.8rem]'>
-        <div className='max-w-[1092px] mx-auto overflow-x-hidden px-[30px]'>
+        <div className='max-w-[1092px] mx-auto flex flex-col gap-y-[32px] overflow-x-hidden px-[30px]'>
           <div className='z-10 relative'>
             <p className='text-[64px] font-bold '>
               ผลงาน/กิจกรรมพวกเรา <span className='text-[#00A3F7]'>CNC</span>
