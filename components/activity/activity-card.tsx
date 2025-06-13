@@ -26,7 +26,7 @@ export default function ActivityCard({ index, activity }: ActivityCardProps) {
       </div>
       <div className='flex flex-row lg:flex-col justify-between gap-y-2 p-4'>
         <div className='flex flex-col gap-y-1'>
-          <p className='text-md lg:text-lg text-left font-bold truncate'>
+          <p className='text-md lg:text-lg text-left font-bold truncate w-full max-w-[200px] lg:max-w-max'>
             {activity.title}
           </p>
           <p className='text-default-500 text-xs lg:text-sm'>
