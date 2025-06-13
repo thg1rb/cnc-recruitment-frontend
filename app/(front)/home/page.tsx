@@ -5,8 +5,8 @@ import { about } from '@/data/about';
 
 export default function AboutPage() {
   return (
-    <main className='min-h-screen relative overflow-x-hidden overflow-y-scroll snap-y snap-mandatory h-screen'>
-      <div className='flex flex-col justify-center justify-items-center items-center text-center gap-5 z-50 h-screen snap-start relative'>
+    <main className='min-h-screen relative overflow-x-hidden overflow-y-scroll snap-y snap-mandatory h-screen scroll-smooth'>
+      <div className='flex flex-col justify-center justify-items-center items-center text-center gap-5 z-10 h-screen snap-start relative'>
         <Image
           src={logo}
           width={254}
@@ -44,6 +44,14 @@ export default function AboutPage() {
       <section className="h-screen bg-green-200 flex items-center justify-center snap-start">
         <h1 className="text-4xl font-bold">Section 3</h1>
       </section> */}
+      <div className='h-screen relative bg-[radial-gradient(ellipse_at_center,_rgba(0,163,247,0.2)_0%,_rgba(0,163,247,0.08)_40%,_transparent_80%)]'>
+        <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={500} height={269} className="z-0 absolute -left-[150px] top-[307px] animate-floatX" />
+        <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={288} height={155} className="z-0 absolute left-[173px] top-[62px] animate-floatX" />
+        <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={560} height={253} className="z-0 absolute -right-[173px] top-[45px] animate-floatX" />
+        <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[510px] top-[518px] animate-floatX" />
+        <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[310px] top-[818px] animate-floatX" />
+      </div>
+      <div className=' h-screen snap-start' id='test'></div>
       <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={500} height={269} className="z-0 absolute -left-[150px] top-[307px] animate-floatX" />
       <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={288} height={155} className="z-0 absolute left-[173px] top-[62px] animate-floatX" />
       <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={560} height={253} className="z-0 absolute -right-[173px] top-[45px] animate-floatX" />

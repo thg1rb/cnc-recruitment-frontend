@@ -43,7 +43,7 @@ const components: { title: string; href: string }[] = [
 export default function Navbar() {
   const [isOpen, setIsOpen] = React.useState(false);
   return (
-    <div className='w-full bg-slate-700'>
+    <div className='w-full'>
       <NavigationMenu className='py-[10px] sm:px-[48px] md:px-[70px] px-[25px]'>
         <NavigationMenuList>
           <NavigationMenuItem className='flex items-center'>
@@ -87,7 +87,7 @@ export default function Navbar() {
             </NavigationMenuItem>
             <NavigationMenuItem>
               <Link
-                href='/home'
+                href='#test'
                 legacyBehavior
                 passHref
               >
@@ -134,7 +134,7 @@ export default function Navbar() {
             </NavigationMenuItem> */}
           </div>
         </NavigationMenuList>
-    
+
       </NavigationMenu>
       <NavigationMenu className='top-[58px] z-0'>{isOpen ? <NavbarSheet /> : <div></div>}</NavigationMenu>
     </div>
