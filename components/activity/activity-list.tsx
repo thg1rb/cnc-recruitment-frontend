@@ -5,7 +5,7 @@ import ActivityCard from './activity-card';
 import { ActivityListProps } from '@/type/Activity';
 import { useRouter } from 'next/navigation';
 
-export default function ActivityList({ title, activities }: ActivityListProps) {
+export default function ActivityList({ title, activityKey, activities }: ActivityListProps) {
   const router = useRouter();
   const [isClicked, setIsClicked] = useState(false);
 
@@ -21,9 +21,7 @@ export default function ActivityList({ title, activities }: ActivityListProps) {
           }`}
           onClick={() => {
             setIsClicked(true);
-            router.push(`/activity-more/${encodeURIComponent(title)}?activities=${encodeURIComponent(
-              JSON.stringify(activities)
-            )}`);
+            router.push(`/activity-more/${activityKey}`);
             setTimeout(() => setIsClicked(false), 1000);
           }}
         >

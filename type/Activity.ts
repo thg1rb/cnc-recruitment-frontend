@@ -10,6 +10,7 @@ export interface ActivityCardProps {
 
 export interface ActivityListProps {
   title: string;
+  activityKey: string;
   activities: {
     title: string;
     desc: string;

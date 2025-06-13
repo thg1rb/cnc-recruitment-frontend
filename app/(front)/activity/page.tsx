@@ -22,16 +22,19 @@ export default function ActivityPage() {
         </div>
         <ActivityList
           title={'งานประชุมและกิจกรรมระดับนานาชาติ'}
+          activityKey={'conferences'}
           activities={conferenceActivities}
         />
         <div className='border-b border-gray-300 lg:border-none'></div>
         <ActivityList
           title={'การแข่งขันและแฮกกาธอน'}
+          activityKey={'competitions'}
           activities={competitionActivities}
         />
         <div className='border-b border-gray-300 lg:border-none'></div>
         <ActivityList
           title={'เซสชั่นการสอนและกิจกรรมอื่นๆ'}
+          activityKey={'sessions'}
           activities={sessionActivities}
         />
         <div className='border-b border-gray-300 lg:border-none'></div>
