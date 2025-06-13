@@ -31,8 +31,9 @@ export default function AcitivityMorePage() {
   const router = useRouter();
   const params = useParams();
 
-  const [isPopupOpen, setIsPopupOpen] = useState(false)
-  const [activity, setActivity] = useState<Activity | null>(null)
+  const [isHoveredIcon, setIsHoveredIcon] = useState<boolean>(false);
+  const [isPopupOpen, setIsPopupOpen] = useState<boolean>(false);
+  const [activity, setActivity] = useState<Activity | null>(null);
 
   const setUpActivity = (value: Activity) => {
     setActivity(value)
@@ -58,10 +59,10 @@ export default function AcitivityMorePage() {
                 ผลงาน/กิจกรรมพวกเรา <span className='text-[#00A3F7]'>CNC</span>
               </p>
               <div className='flex gap-[24px] items-center mb-[32px] z-10'>
-                <button className='hover:scale-90 transition-all' onClick={() => {
+                <button className='hover:scale-90 transition-all' onMouseEnter={() => setIsHoveredIcon(true)} onMouseLeave={() => setIsHoveredIcon(false)} onClick={() => {
                   router.push('/activity')
                 }}>
-                  <BackIcon />
+                  <BackIcon isHovered={isHoveredIcon} />
                 </button>
                 <p className='text-[28px] font-[600]'>{title}</p>
               </div>

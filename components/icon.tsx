@@ -1,28 +1,15 @@
 import { IconProps } from '@/type/Icon';
 
-export function BackIcon() {
-  return (
-    <svg
-      width='40'
-      height='40'
-      viewBox='0 0 40 40'
-      fill='none'
-      xmlns='http://www.w3.org/2000/svg'
-    >
-      <path
-        d='M20 0.5C30.7696 0.5 39.5 9.23045 39.5 20C39.5 30.7696 30.7696 39.5 20 39.5C9.23045 39.5 0.5 30.7696 0.5 20C0.5 9.23045 9.23045 0.5 20 0.5Z'
-        stroke='black'
-      />
-      <path
-        d='M22 25.2802L17.6533 20.9335C17.14 20.4202 17.14 19.5802 17.6533 19.0669L22 14.7202'
-        stroke='black'
-        stroke-width='1.5'
-        stroke-miterlimit='10'
-        stroke-linecap='round'
-        stroke-linejoin='round'
-      />
-    </svg>
-  );
+export function BackIcon({ isHovered }: IconProps) {
+  return isHovered ? (<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0 20C0 8.95431 8.95431 0 20 0V0C31.0457 0 40 8.95431 40 20V20C40 31.0457 31.0457 40 20 40V40C8.95431 40 0 31.0457 0 20V20Z" fill="black" />
+    <path d="M22 25.28L17.6533 20.9333C17.14 20.42 17.14 19.58 17.6533 19.0666L22 14.72" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+  </svg>
+  ) : 
+  (<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M20 0.5C30.7696 0.5 39.5 9.23045 39.5 20C39.5 30.7696 30.7696 39.5 20 39.5C9.23045 39.5 0.5 30.7696 0.5 20C0.5 9.23045 9.23045 0.5 20 0.5Z" stroke="black" />
+    <path d="M22 25.28L17.6533 20.9333C17.14 20.42 17.14 19.58 17.6533 19.0666L22 14.72" stroke="#292D32" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+  </svg>);
 }
 
 export function ArrowRight() {
@@ -179,7 +166,5 @@ export function MinimizeIcon({ isHovered }: IconProps) {
     <path d="M21.3333 14.6667V18.6667H25.3333" stroke="#292D32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
     <path d="M26 14L22 18" stroke="#292D32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
     <path d="M18 22L14 26" stroke="#292D32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-  </svg>)
-
-
+  </svg>);
 }
