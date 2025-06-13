@@ -22,28 +22,25 @@ export default function ProfessorPopup({
         onClick={() => setShowPopup(false)}
       >
         <div
-          className='w-[800px]'
+          className='w-[300px] sm:w-[800px]'
           onClick={(e) => e.stopPropagation()}
         >
           <div className='bg-white p-6 rounded-2xl'>
             <p className='font-semibold'>อาจารย์ประจำห้องปฏิบัติการ</p>
-            <div className='flex flex-row gap-4'>
-              <div className='flex flex-col items-start gap-2 w-[300px] h-[450px] flex-shrink-0 mt-5'>
+            <div className='flex flex-col sm:flex-row gap-4'>
+              <div className='flex flex-col items-start gap-2 w-[300px] h-[300px] sm:h-[350px] flex-shrink-0 mt-5'>
                 <Image
+                  width={300}
+                  height={250}
                   src={professor.image}
-                  width={250}
-                  height={400}
+                  className='w-[200px] sm:w-[250px] h-[250px] sm:h-[400px] overflow-auto object-cover rounded-[16px]'
                   priority
                   alt='logo'
-                  style={{
-                    objectFit: 'cover',
-                    borderRadius: '16px',
-                  }}
                 />
                 <p className='text-lg font-semibold h-fit'>{professor.name}</p>
                 <p className='text-sm text-balance'>{professor.email}</p>
               </div>
-              <div className='flex flex-col gap-2 w-full h-[450px] pt-6 overflow-y-scroll'>
+              <div className='flex flex-col gap-2 w-full h-[250px] sm:h-[450px] pt-6 overflow-y-scroll'>
                 <p className='text-md font-semibold'>
                   ความเชี่ยวชาญ และงานวิจัยที่สนใจ
                 </p>

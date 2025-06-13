@@ -6,7 +6,7 @@ export default function Professor({id, setShowPopup, showPopup, setProfessorID}:
     const professor = professorsData.find((professor) => professor.id === id);  
   return(professor &&
         <div className='flex flex-col items-start gap-2 w-[250px] h-[400px] flex-shrink-0 mt-5'>
-        <div className='w-full h-[400px] overflow-hidden rounded-[8px]' onClick={() => {setProfessorID(id); setShowPopup(!showPopup)}}>
+        <div className='w-full h-[400px] overflow-hidden rounded-[16px]' onClick={() => {setProfessorID(id); setShowPopup(!showPopup)}}>
         <Image
           src={professor.image}
           width={250}
