@@ -5,53 +5,50 @@ import { about } from '@/data/about';
 
 export default function AboutPage() {
   return (
-    <main className='flex flex-col justify-center items-center gap-20'>
-      <div className='flex flex-col justify-center justify-items-center items-center text-center gap-5'>
+    <main className='min-h-screen relative overflow-x-hidden overflow-y-scroll snap-y snap-mandatory h-screen'>
+      <div className='flex flex-col justify-center justify-items-center items-center text-center gap-5 z-50 h-screen snap-start relative'>
         <Image
           src={logo}
-          width={266}
+          width={254}
+          height={130}
           alt='logo'
         />
-        <h1>
-          <span className='text-sky-500'>C</span>
-          ommunications, i
-          <span className='text-sky-500'>N</span>tegrated
-          Systems{' '}
-        </h1>
-        <h1>
-          and <span className='text-sky-500'>C</span>loud
-          Research Laboratory{' '}
-        </h1>
-        <p className='text-balance '>
-          ห้องปฏิบัติการและวิจัย CNC
-          สังกัดภาควิชาวิทยาการคอมพิวเตอร์ <br />
-          คณะวิทยาศาสตร์ มหาวิทยาลัยเกษตรศาสตร์ บางเขน
-        </p>
-      </div>
-      <div className='w-4/5'>
-        {/* <div >  */}
-        <div className='flex  flex-col-reverse justify-between justify-items-center  md:flex-row pt-5'>
-          <div className='flex flex-col gap-2 w-3/5 '>
-            <h1>Activities & Research</h1>
-            <p>
-              Communication Networks, Data Science, Web
-              Technology, Software Engineer and
-              Applications, IoT, Deep Learning เป็นต้น
-            </p>
-            <li>C With ต้องสู้</li>
-            <li>Fun(d) Com</li>
-            <li>Python Clinic</li>
+        <div className='flex flex-col gap-[50px] '>
+          <div className=''>
+            <h1 className='font-[500]'>
+              <span className='text-sky-500'>C</span>
+              ommunications, i
+              <span className='text-sky-500'>N</span>tegrated
+              Systems{' '}
+            </h1>
+            <h1 className='font-[500]'>
+              and <span className='text-sky-500'>C</span>loud
+              Research Laboratory{' '}
+            </h1>
           </div>
-          <div>
-            <Image
-              src={pic}
-              alt='logo'
-              width={470}
-            />
-          </div>
-          {/* </div> */}
+          <p className='text-balance '>
+            ห้องปฏิบัติการที่มุ่งเน้นพัฒนาความรู้ และทักษะด้านเครือข่ายคอมพิวเตอร์ (Network) การพัฒนาซอฟต์แวร์ <br />
+            DevOps, การประมวลผลบนคลาวด์ (Cloud) และวิทยาการข้อมูล (Data Science)
+          </p>
         </div>
+        <button className='bg-[#00A3F7] text-white rounded-full py-[11px] px-[22px]'>
+          เข้าร่วมกับเรา
+        </button>
       </div>
+      {/* <section className="h-screen bg-red-200 flex items-center justify-center snap-start">
+        <h1 className="text-4xl font-bold">Section 1</h1>
+      </section>
+      <section className="h-screen bg-blue-200 flex items-center justify-center snap-start">
+        <h1 className="text-4xl font-bold">Section 2</h1>
+      </section>
+      <section className="h-screen bg-green-200 flex items-center justify-center snap-start">
+        <h1 className="text-4xl font-bold">Section 3</h1>
+      </section> */}
+      <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={500} height={269} className="z-0 absolute -left-[150px] top-[307px] animate-floatX" />
+      <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={288} height={155} className="z-0 absolute left-[173px] top-[62px] animate-floatX" />
+      <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={560} height={253} className="z-0 absolute -right-[173px] top-[45px] animate-floatX" />
+      <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[510px] top-[518px] animate-floatX" />
+      <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[310px] top-[818px] animate-floatX" />
     </main>
   );
 }
