@@ -1,8 +1,12 @@
 'use client';
 import Professor from '@/components/professor-card';
 import { professorsData } from '@/app/(front)/professors/data';
+import { useState } from 'react';
+import ProfessorPopup from './professor-popup';
 
 export default function ProfessorsSection() {
+  const [showPopup, setShowPopup] = useState(false);
+  const [professorID, setProfessorID] = useState('');
   return (
     <div>
       <h1 className='py-4'>
@@ -15,15 +19,19 @@ export default function ProfessorsSection() {
           {professorsData.map((professor) => (
             <Professor
               key={professor.id}
-              image={professor.image}
-              name={professor.name}
-              email={professor.email}
               id={professor.id}
+              setShowPopup={setShowPopup}
+              showPopup={showPopup}
+              setProfessorID={setProfessorID}
             />
           ))}
-
         </div>
       </div>
+      <ProfessorPopup
+        professorID={professorID}
+        isVisible={showPopup}
+        setShowPopup={setShowPopup}
+      />
     </div>
   );
 }

@@ -1,8 +1,12 @@
-import Image from 'next/image';
+'use client';
 import Professor from '@/components/professor-card';
 import { professorsData } from '@/app/(front)/professors/data';
+import { useState } from 'react';
+import ProfessorPopup from '@/components/professor-popup';
 
 export default function ProfessorPage() {
+  const [showPopup, setShowPopup] = useState(false);
+  const [professorID, setProfessorID] = useState('');
   return (
     <main className='flex flex-col justify-start items-center gap-20'>
       <div className='flex flex-col justify-start justify-items-start items-start text-center gap-5 '>
@@ -12,17 +16,22 @@ export default function ProfessorPage() {
         </h1>
 
         <div className='grid grid-cols-3 gap-8 px-4 pb-10'>
-            {professorsData.map((professor) => (
-              <Professor
-                key={professor.id}
-                image={professor.image}
-                name={professor.name}
-                email={professor.email}
-                id={professor.id}
-              />
-            ))}
-          </div>
+          {professorsData.map((professor) => (
+            <Professor
+              key={professor.id}
+              id={professor.id}
+              setShowPopup={setShowPopup}
+              showPopup={showPopup}
+              setProfessorID={setProfessorID}
+            />
+          ))}
+        </div>
       </div>
+      <ProfessorPopup
+        professorID={professorID}
+        isVisible={showPopup}
+        setShowPopup={setShowPopup}
+      />
     </main>
   );
 }
