@@ -2,6 +2,7 @@ import Image from 'next/image'
 import React from 'react'
 
 import Chavarith from '@/public/image/Chavalit.jpeg';
+import { ArrowRightIcon } from './icons/icon';
 
 const Items = [
   {
@@ -30,7 +31,7 @@ export default function AboutActivityHistory() {
       </div>
       <div className='mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6'>
         {Items.map(item => (
-          <div className='relative h-[500px] rounded-3xl overflow-hidden'>
+          <div key={item.date} className='relative h-[500px] rounded-3xl overflow-hidden'>
             <div className='w-full h-full'>
               <Image className='w-full h-full object-cover' src={Chavarith} alt="Activity Image" />
             </div>
@@ -41,7 +42,7 @@ export default function AboutActivityHistory() {
               </div>
               <div>
                 <div className='grid place-items-center size-[40px] text-white border border-white rounded-full'>
-                  &gt;
+                  <ArrowRightIcon />
                 </div>
               </div>
             </div>
