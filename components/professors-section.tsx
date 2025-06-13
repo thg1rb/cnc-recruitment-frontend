@@ -8,7 +8,7 @@ export default function ProfessorsSection() {
   const [showPopup, setShowPopup] = useState(false);
   const [professorID, setProfessorID] = useState('');
   return (
-    <div className='mx-5 sm:mx-20 items-center snap-start'>
+    <div className='sm:mx-20 items-center snap-start'>
       <h1 className='py-4'>
         <span>อาจารย์และ</span> <br />
         <span>บุคลากรใน </span>
