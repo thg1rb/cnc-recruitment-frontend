@@ -20,6 +20,7 @@ import { ModeToggle } from '../shared/mode';
 import { NavbarSheet } from '../navbar-sheet';
 
 import { HamburgerMenuIcon, Cross1Icon } from '@radix-ui/react-icons';
+import { MenuIcon } from '../icon';
 
 const components: { title: string; href: string }[] = [
   {
@@ -45,18 +46,19 @@ export default function Navbar() {
   return (
     <div className='w-full'>
       <NavigationMenu className='py-[10px] sm:px-[48px] md:px-[70px] px-[25px]'>
-        <NavigationMenuList>
-          <NavigationMenuItem className='flex items-center'>
-            <Link href='/home'>
-              <Image
-                src='/image/cnclogo.png'
-                width={64}
-                height={45}
-                priority
-                alt='logo'
-              />
-            </Link>
-            {/* <Link
+        <div className='flex items-center'>
+          <NavigationMenuList>
+            <NavigationMenuItem className='flex mr-3'>
+              <Link href='/home'>
+                <Image
+                  src='/image/cnclogo.png'
+                  width={64}
+                  height={45}
+                  priority
+                  alt='logo'
+                />
+              </Link>
+              {/* <Link
               href='/'
               legacyBehavior
               passHref
@@ -65,8 +67,87 @@ export default function Navbar() {
                 CNC Lab
               </NavigationMenuLink>
             </Link> */}
-          </NavigationMenuItem>
-          <div className='hidden md:flex'>
+            </NavigationMenuItem>
+            <button className='md:hidden hover:scale-90 transition-all ' onClick={() => {
+              setIsOpen(!isOpen)
+            }}>
+              <MenuIcon />
+            </button>
+            <div className='hidden md:flex items-center'>
+              <NavigationMenuItem>
+                <Link
+                  href='/home'
+                  legacyBehavior
+                  passHref
+                >
+                  <NavigationMenuLink className={navigationMenuTriggerStyle()}>เกี่ยวกับเรา</NavigationMenuLink>
+                </Link>
+              </NavigationMenuItem>
+              <NavigationMenuItem>
+                <Link
+                  href='/activity'
+                  legacyBehavior
+                  passHref
+                >
+                  <NavigationMenuLink className={navigationMenuTriggerStyle()}>ผลงาน/กิจกรรม</NavigationMenuLink>
+                </Link>
+              </NavigationMenuItem>
+              <NavigationMenuItem>
+                <Link
+                  href='#test'
+                  legacyBehavior
+                  passHref
+                >
+                  <NavigationMenuLink className={navigationMenuTriggerStyle()}>อาจารย์ประจำห้องปฏิบัติการ</NavigationMenuLink>
+                </Link>
+              </NavigationMenuItem>
+              {/* <NavigationMenuItem>
+              <Link
+                href='/'
+                legacyBehavior
+                passHref
+              >
+                <NavigationMenuLink className={navigationMenuTriggerStyle()}>Threads</NavigationMenuLink>
+              </Link>
+            </NavigationMenuItem> */}
+              {/* <NavigationMenuItem>
+            <Link
+                href='/members'
+                legacyBehavior
+                passHref
+              >
+                <NavigationMenuLink className={navigationMenuTriggerStyle()}>Members</NavigationMenuLink>
+              </Link>
+
+            </NavigationMenuItem> */}
+              {/* <NavigationMenuItem>
+            <Link
+                href='/awards'
+                legacyBehavior
+                passHref
+              >
+                <NavigationMenuLink className={navigationMenuTriggerStyle()}>Awards</NavigationMenuLink>
+              </Link>
+            </NavigationMenuItem> */}
+              {/* <NavigationMenuItem>
+            <Link
+                href='/contact'
+                legacyBehavior
+                passHref
+              >
+                <NavigationMenuLink className={navigationMenuTriggerStyle()}>Contact</NavigationMenuLink>
+              </Link>
+
+            </NavigationMenuItem> */}
+            </div>
+          </NavigationMenuList>
+        </div>
+        <div className='flex items-center'>
+          <button className='rounded-full border-black border-[1px] py-[11px] px-[22px] font-[400] text-[16px] hover:scale-90 transition-all hover:bg-black hover:text-white'>ติดต่อเรา</button>
+        </div>
+
+        <div className={` transition-all fixed top-[100px] left-[20px] right-[20px] rounded backdrop-blur-lg  bg-white/80 p-5 md:hidden ${isOpen ? "opacity-100 scale-100" : "scale-90 opacity-0 pointer-events-none"}`}>
+          <div className='flex flex-col items-center gap-5 list-none'>
             <NavigationMenuItem>
               <Link
                 href='/home'
@@ -82,7 +163,7 @@ export default function Navbar() {
                 legacyBehavior
                 passHref
               >
-                <NavigationMenuLink className={navigationMenuTriggerStyle()}>ผลงานเกี่ยวกับเรา</NavigationMenuLink>
+                <NavigationMenuLink className={navigationMenuTriggerStyle()}>ผลงาน/กิจกรรม</NavigationMenuLink>
               </Link>
             </NavigationMenuItem>
             <NavigationMenuItem>
@@ -94,49 +175,10 @@ export default function Navbar() {
                 <NavigationMenuLink className={navigationMenuTriggerStyle()}>อาจารย์ประจำห้องปฏิบัติการ</NavigationMenuLink>
               </Link>
             </NavigationMenuItem>
-            {/* <NavigationMenuItem>
-              <Link
-                href='/'
-                legacyBehavior
-                passHref
-              >
-                <NavigationMenuLink className={navigationMenuTriggerStyle()}>Threads</NavigationMenuLink>
-              </Link>
-            </NavigationMenuItem> */}
-            {/* <NavigationMenuItem>
-            <Link
-                href='/members'
-                legacyBehavior
-                passHref
-              >
-                <NavigationMenuLink className={navigationMenuTriggerStyle()}>Members</NavigationMenuLink>
-              </Link>
-
-            </NavigationMenuItem> */}
-            {/* <NavigationMenuItem>
-            <Link
-                href='/awards'
-                legacyBehavior
-                passHref
-              >
-                <NavigationMenuLink className={navigationMenuTriggerStyle()}>Awards</NavigationMenuLink>
-              </Link>
-            </NavigationMenuItem> */}
-            {/* <NavigationMenuItem>
-            <Link
-                href='/contact'
-                legacyBehavior
-                passHref
-              >
-                <NavigationMenuLink className={navigationMenuTriggerStyle()}>Contact</NavigationMenuLink>
-              </Link>
-
-            </NavigationMenuItem> */}
           </div>
-        </NavigationMenuList>
-
+        </div>
       </NavigationMenu>
-      <NavigationMenu className='top-[58px] z-0'>{isOpen ? <NavbarSheet /> : <div></div>}</NavigationMenu>
+      {/* <NavigationMenu className='top-[58px] z-0 opacity-0'>{isOpen ? <NavbarSheet /> : <div></div>}</NavigationMenu> */}
     </div>
   );
 }
