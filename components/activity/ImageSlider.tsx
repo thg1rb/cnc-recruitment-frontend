@@ -2,9 +2,9 @@
 import Image from "next/image";
 import { ArrowLeft, ArrowRight } from "../icon";
 import { useState } from "react";
-import { ActivityMore } from "@/type/ActivityMore";
+import { Activity } from "@/type/ActivityMore";
 
-export default function ImageSlider({ sliderDataArray }: { sliderDataArray: ActivityMore[] }) {
+export default function ImageSlider({ sliderDataArray, setUpActivity, togglePopup }: { sliderDataArray: Activity[], setUpActivity: (value: Activity) => void, togglePopup: () => void }) {
 
   const [currentImageIndex, setCurrentImageIndex] = useState(0)
   const nextImage = () => setCurrentImageIndex((prev) => (prev + 1))
@@ -14,7 +14,7 @@ export default function ImageSlider({ sliderDataArray }: { sliderDataArray: Acti
     <div className="flex transition-transform ease-in-out duration-500"
       style={{ transform: `translateX(-${currentImageIndex * 100}%)` }}
     >
-      {sliderDataArray.map((element: ActivityMore, index: number) => (
+      {sliderDataArray.map((element: Activity, index: number) => (
         <div className="w-full h-[500px] flex-shrink-0 relative " key={index}>
           <Image src={element.image} className="object-cover " fill alt={element.title} />
         </div>
@@ -25,7 +25,10 @@ export default function ImageSlider({ sliderDataArray }: { sliderDataArray: Acti
         <p className="text-[16px] lg:text-[20px] text-center lg:text-left font-[600]">{sliderDataArray[currentImageIndex].title}</p>
         <p className="text-[12px] lg:text-[16px] text-center lg:text-left font-[400]">{sliderDataArray[currentImageIndex].date}</p>
       </div>
-      <button className="text-[12px] lg:text-[16px] border-white border-2 py-[11px] px-[22px] rounded-full hover:bg-white hover:text-black transition-all">
+      <button className="text-[12px] lg:text-[16px] border-white border-2 py-[11px] px-[22px] rounded-full hover:bg-white hover:text-black transition-all" onClick={() => {
+        setUpActivity(sliderDataArray[currentImageIndex])
+        togglePopup()
+      }}>
         ดูรายละเอียด
       </button>
     </div>

@@ -1,5 +1,6 @@
 'use client';
 import ActivityListMore from '@/components/activity/activity-list-more';
+import AcitvityPopup from '@/components/activity/activity-popup';
 import ImageSlider from '@/components/activity/ImageSlider';
 import { BackIcon } from '@/components/icon';
 import Footer from '@/components/layout/footer';
@@ -8,8 +9,10 @@ import {
   conferenceActivities,
   sessionActivities,
 } from '@/data/activities';
+import { Activity } from '@/type/ActivityMore';
 import Image from 'next/image';
-import { notFound, useParams } from 'next/navigation';
+import { notFound, useParams, useRouter } from 'next/navigation';
+import { useState } from 'react';
 
 const titles = {
   conferences: 'งานประชุมและกิจกรรมระดับนานาชาติ',
@@ -23,8 +26,21 @@ const activityMap = {
   sessions: sessionActivities,
 };
 
+
 export default function AcitivityMorePage() {
+  const router = useRouter();
   const params = useParams();
+
+  const [isPopupOpen, setIsPopupOpen] = useState(false)
+  const [activity, setActivity] = useState<Activity | null>(null)
+
+  const setUpActivity = (value: Activity) => {
+    setActivity(value)
+  }
+  const togglePopup = () => {
+    setIsPopupOpen(!isPopupOpen)
+  }
+
   const activityKey = decodeURIComponent(
     Array.isArray(params.activityKey) ? params.activityKey[0] : params.activityKey
   ) as 'conferences' | 'competitions' | 'sessions';
@@ -42,14 +58,19 @@ export default function AcitivityMorePage() {
                 ผลงาน/กิจกรรมพวกเรา <span className='text-[#00A3F7]'>CNC</span>
               </p>
               <div className='flex gap-[24px] items-center mb-[32px] z-10'>
-                <BackIcon />
+                <button className='hover:scale-90 transition-all' onClick={() => {
+                  router.push('/activity')
+                }}>
+                  <BackIcon />
+                </button>
                 <p className='text-[28px] font-[600]'>{title}</p>
               </div>
-              <ImageSlider sliderDataArray={activities} />
-              <ActivityListMore activities={activities} />
+              <ImageSlider sliderDataArray={activities} setUpActivity={setUpActivity} togglePopup={togglePopup} />
+              <ActivityListMore activities={activities} setUpActivity={setUpActivity} togglePopup={togglePopup} />
             </div>
             <Footer />
           </div>
+          <AcitvityPopup activity={activity} togglePopup={togglePopup} isPopupOpen={isPopupOpen} />
           <Image
             src={'/image/activity-more/cloud.png'}
             alt='Cloud'

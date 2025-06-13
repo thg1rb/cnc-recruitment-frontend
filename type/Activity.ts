@@ -1,20 +1,16 @@
+import { Activity } from "./ActivityMore";
+
 export interface ActivityCardProps {
   index: number;
-  activity: {
-    title: string;
-    desc: string;
-    date: string;
-    image: string;
-  };
+  activity: Activity;
+  setUpActivity : (value: Activity) => void; 
+  togglePopup : () => void;
 }
 
 export interface ActivityListProps {
   title: string;
   activityKey: string;
-  activities: {
-    title: string;
-    desc: string;
-    date: string;
-    image: string;
-  }[];
+  activities:  Activity[]
+  setUpActivity : (value: Activity) => void; 
+  togglePopup : () => void;
 }

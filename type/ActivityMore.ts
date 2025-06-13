@@ -1,4 +1,4 @@
-export interface ActivityMore {
+export interface Activity {
     title: string;
     desc: string;
     date: string;

@@ -4,8 +4,9 @@ import { Card, Image } from '@nextui-org/react';
 import MaximizeIcon from '../icon';
 import React, { useState } from 'react';
 import { ActivityCardProps } from '@/type/Activity';
+import AcitvityPopup from './activity-popup';
 
-export default function ActivityCard({ index, activity }: ActivityCardProps) {
+export default function ActivityCard({ index, activity, setUpActivity, togglePopup }: ActivityCardProps) {
   const [isCardHovered, setIsCardHovered] = useState(false);
 
   return (
@@ -33,9 +34,12 @@ export default function ActivityCard({ index, activity }: ActivityCardProps) {
             {activity.date}
           </p>
         </div>
-        <div className='self-end'>
+        <button className='self-end' onClick={() => {
+          setUpActivity(activity)
+          togglePopup()
+        }}>
           <MaximizeIcon isHovered={isCardHovered} />
-        </div>
+        </button>
       </div>
     </div>
   );
