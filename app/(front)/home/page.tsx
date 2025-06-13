@@ -2,7 +2,7 @@ import Image from 'next/image';
 import logo from '@/public/image/cnclogo.png';
 import pic from '@/public/image/pics.png';
 import { about } from '@/data/about';
-
+import AboutInfo from '@/app/(front)/about-info/page';
 export default function AboutPage() {
   return (
     <main className='min-h-screen relative overflow-x-hidden overflow-y-scroll snap-y snap-mandatory h-screen scroll-smooth'>
