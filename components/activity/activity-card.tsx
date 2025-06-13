@@ -10,10 +10,14 @@ export default function ActivityCard({ index, activity, setUpActivity, togglePop
   const [isCardHovered, setIsCardHovered] = useState(false);
 
   return (
-    <div
+    <button
       key={index}
       onMouseEnter={() => setIsCardHovered(true)}
       onMouseLeave={() => setIsCardHovered(false)}
+      onClick={() => {
+        setUpActivity(activity)
+        togglePopup()
+      }}
       className='rounded-lg cursor-pointer overflow-hidden hover:shadow-md transition-all hover:scale-95'
     >
       <div className='p-0'>
@@ -29,17 +33,14 @@ export default function ActivityCard({ index, activity, setUpActivity, togglePop
           <p className='text-md lg:text-lg text-left font-bold truncate'>
             {activity.title}
           </p>
-          <p className='text-default-500 text-xs lg:text-sm'>
+          <p className='text-default-500 text-xs lg:text-sm text-left'>
             {activity.date}
           </p>
         </div>
-        <button className='self-end' onClick={() => {
-          setUpActivity(activity)
-          togglePopup()
-        }}>
+        <div className='self-end'>
           <MaximizeIcon isHovered={isCardHovered} />
-        </button>
+        </div>
       </div>
-    </div>
+    </button>
   );
 }
