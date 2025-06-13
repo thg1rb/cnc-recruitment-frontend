@@ -3,6 +3,7 @@ import logo from '@/public/image/cnclogo.png';
 import pic from '@/public/image/pics.png';
 import { about } from '@/data/about';
 import AboutInfo from '@/app/(front)/about-info/page';
+import ProfessorsSection from '@/components/professors-section';
 export default function AboutPage() {
   return (
     <main className='min-h-screen relative overflow-x-hidden overflow-y-scroll snap-y snap-mandatory h-screen scroll-smooth'>
@@ -51,8 +52,11 @@ export default function AboutPage() {
         <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[510px] top-[518px] animate-floatX" />
         <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[310px] top-[818px] animate-floatX" />
       </div>
-      <div className=' h-screen snap-start pt-40' id='test'>
+      <div className=' h-screen snap-start pt-40 pb-40 flex flex-col' id='test'>
         <AboutInfo/>
+        <div className='sm:m-20'>
+          <ProfessorsSection />
+        </div>
       </div>
       <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={500} height={269} className="z-0 absolute -left-[150px] top-[307px] animate-floatX" />
       <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={288} height={155} className="z-0 absolute left-[173px] top-[62px] animate-floatX" />
