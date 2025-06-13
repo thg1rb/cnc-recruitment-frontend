@@ -12,7 +12,7 @@ export default function ActivityListMore({ activities }: { activities: ActivityM
           <ActivityCard
             key={index}
             index={index}
-            item={activity}
+            activity={activity}
           />
         </div>
       ))}

@@ -5,7 +5,7 @@ import ScaleUpIcon from '../icon';
 import React, { useState } from 'react';
 import { ActivityCardProps } from '@/type/Activity';
 
-export default function ActivityCard({ index, item }: ActivityCardProps) {
+export default function ActivityCard({ index, activity }: ActivityCardProps) {
   const [isHovered, setIsHovered] = useState(false);
 
   return (
@@ -17,9 +17,9 @@ export default function ActivityCard({ index, item }: ActivityCardProps) {
     >
       <div className='p-0'>
         <Image
-          alt={item.title}
+          alt={activity.title}
           className='w-full rounded-xl object-cover h-[200px]'
-          src={item.image}
+          src={activity.image}
           width='100%'
         />
       </div>
@@ -27,9 +27,9 @@ export default function ActivityCard({ index, item }: ActivityCardProps) {
         <div className='w-full flex items-end justify-between'>
           <div className='flex flex-col gap-y-2 items-start'>
             <p className='text-md lg:text-lg text-left font-bold'>
-              {item.title}
+              {activity.title}
             </p>
-            <p className='text-default-500 text-xs lg:text-sm'>{item.date}</p>
+            <p className='text-default-500 text-xs lg:text-sm'>{activity.date}</p>
           </div>
           <ScaleUpIcon isHovered={isHovered} />
         </div>

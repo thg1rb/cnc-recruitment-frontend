@@ -3,8 +3,10 @@
 import React, { useState } from 'react';
 import ActivityCard from './activity-card';
 import { ActivityListProps } from '@/type/Activity';
+import { useRouter } from 'next/navigation';
 
 export default function ActivityList({ title, activities }: ActivityListProps) {
+  const router = useRouter();
   const [isClicked, setIsClicked] = useState(false);
 
   return (
@@ -19,7 +21,9 @@ export default function ActivityList({ title, activities }: ActivityListProps) {
           }`}
           onClick={() => {
             setIsClicked(true);
-
+            router.push(`/activity-more/${encodeURIComponent(title)}?activities=${encodeURIComponent(
+              JSON.stringify(activities)
+            )}`);
             setTimeout(() => setIsClicked(false), 1000);
           }}
         >
@@ -31,7 +35,7 @@ export default function ActivityList({ title, activities }: ActivityListProps) {
           <ActivityCard
             key={index}
             index={index}
-            item={activity}
+            activity={activity}
           />
         ))}
       </div>
