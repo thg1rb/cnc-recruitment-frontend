@@ -51,7 +51,9 @@ export default function AboutPage() {
         <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[510px] top-[518px] animate-floatX" />
         <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[310px] top-[818px] animate-floatX" />
       </div>
-      <div className=' h-screen snap-start' id='test'></div>
+      <div className=' h-screen snap-start pt-40' id='test'>
+        <AboutInfo/>
+      </div>
       <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={500} height={269} className="z-0 absolute -left-[150px] top-[307px] animate-floatX" />
       <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={288} height={155} className="z-0 absolute left-[173px] top-[62px] animate-floatX" />
       <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={560} height={253} className="z-0 absolute -right-[173px] top-[45px] animate-floatX" />
