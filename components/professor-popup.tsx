@@ -1,6 +1,9 @@
+'use client';
+import { useState } from 'react';
 import { professorsData } from '@/app/(front)/professors/data';
 import { on } from 'events';
 import Image from 'next/image';
+import { MinimizeIcon } from './icon';
 
 export default function ProfessorPopup({
   professorID,
@@ -14,6 +17,7 @@ export default function ProfessorPopup({
   const professor = professorsData.find(
     (professor) => professor.id === professorID
   );
+  const [isCardHovered, setIsCardHovered] = useState(false);
   if (!isVisible) return null;
   return (
     professor && (
@@ -26,7 +30,21 @@ export default function ProfessorPopup({
           onClick={(e) => e.stopPropagation()}
         >
           <div className='bg-white p-6 rounded-2xl'>
-            <p className='font-semibold'>อาจารย์ประจำห้องปฏิบัติการ</p>
+            <div className='flex flex-row justify-between items-center w-full'>
+              <p className='font-semibold'>อาจารย์ประจำห้องปฏิบัติการ</p>
+              <button
+                className='text-sm text-balance'
+                onClick={() => {
+                  setShowPopup(false);
+                  setIsCardHovered(false);
+                }}
+                onMouseEnter={() => setIsCardHovered(true)}
+                onMouseLeave={() => setIsCardHovered(false)}
+              >
+                <MinimizeIcon isHovered={isCardHovered} />
+              </button>
+            </div>
+            {/* <p className='font-semibold'>อาจารย์ประจำห้องปฏิบัติการ</p> */}
             <div className='flex flex-col sm:flex-row gap-4'>
               <div className='flex flex-col items-start gap-2 w-[300px] h-[300px] sm:h-[350px] flex-shrink-0 mt-5'>
                 <Image

@@ -94,7 +94,7 @@ export default function Navbar() {
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <Link
-                  href='#test'
+                  href='/professors'
                   legacyBehavior
                   passHref
                 >

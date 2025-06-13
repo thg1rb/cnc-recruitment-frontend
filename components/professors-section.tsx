@@ -8,13 +8,13 @@ export default function ProfessorsSection() {
   const [showPopup, setShowPopup] = useState(false);
   const [professorID, setProfessorID] = useState('');
   return (
-    <div>
+    <div className='mx-5 sm:mx-20 items-center snap-start'>
       <h1 className='py-4'>
         <span>อาจารย์และ</span> <br />
         <span>บุคลากรใน </span>
         <span className='text-[#00A3F7]'>CNC</span>
       </h1>
-      <div className='flex overflow-x-auto gap-4 px-4 py-2 w-full'>
+      <div className='overflow-x-auto gap-4 px-4 py-2 w-full items-center justify-center'>
         <div className='flex flex-nowrap gap-4'>
           {professorsData.map((professor) => (
             <Professor
