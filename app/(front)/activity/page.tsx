@@ -38,8 +38,8 @@ export default function ActivityPage() {
           activities={sessionActivities}
         />
         <div className='border-b border-gray-300 lg:border-none'></div>
+        <Footer />
       </div>
-      <Footer />
       <div>
         <Image
           src={'/image/activity-more/cloud.png'}

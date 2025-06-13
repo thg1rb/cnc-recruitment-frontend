@@ -1,4 +1,4 @@
-import { ScaleUpIconProps } from '@/type/Icon';
+import { IconProps } from '@/type/Icon';
 
 export function BackIcon() {
   return (
@@ -67,7 +67,7 @@ export function ArrowLeft() {
   );
 }
 
-export default function ScaleUpIcon({ isHovered }: ScaleUpIconProps) {
+export default function MaximizeIcon({ isHovered }: IconProps) {
   return (
     <div>
       {isHovered ? (

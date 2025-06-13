@@ -1,19 +1,20 @@
 'use client';
 
 import { Card, Image } from '@nextui-org/react';
-import ScaleUpIcon from '../icon';
+import MaximizeIcon from '../icon';
 import React, { useState } from 'react';
 import { ActivityCardProps } from '@/type/Activity';
 
 export default function ActivityCard({ index, activity }: ActivityCardProps) {
-  const [isHovered, setIsHovered] = useState(false);
+  const [isCardHovered, setIsCardHovered] = useState(false);
 
   return (
-    <Card
+    <div
       key={index}
-      onMouseEnter={() => setIsHovered(true)}
-      onMouseLeave={() => setIsHovered(false)}
-      className='rounded-lg cursor-pointer overflow-hidden hover:shadow-sm transition-all hover:scale-95'
+      onMouseEnter={() => setIsCardHovered(true)}
+      onMouseLeave={() => setIsCardHovered(false)}
+      onClick={() => console.log("Hello")}
+      className='rounded-lg cursor-pointer overflow-hidden hover:shadow-md transition-all hover:scale-95'
     >
       <div className='p-0'>
         <Image
@@ -23,17 +24,19 @@ export default function ActivityCard({ index, activity }: ActivityCardProps) {
           width='100%'
         />
       </div>
-      <div className='flex flex-col items-start p-4'>
-        <div className='w-full flex items-end justify-between'>
-          <div className='flex flex-col gap-y-2 items-start'>
-            <p className='text-md lg:text-lg text-left font-bold'>
-              {activity.title}
-            </p>
-            <p className='text-default-500 text-xs lg:text-sm'>{activity.date}</p>
-          </div>
-          <ScaleUpIcon isHovered={isHovered} />
+      <div className='flex flex-row lg:flex-col justify-between gap-y-2 p-4'>
+        <div className='flex flex-col gap-y-1'>
+          <p className='text-md lg:text-lg text-left font-bold'>
+            {activity.title}
+          </p>
+          <p className='text-default-500 text-xs lg:text-sm'>
+            {activity.date}
+          </p>
+        </div>
+        <div className='self-end'>
+          <MaximizeIcon isHovered={isCardHovered} />
         </div>
       </div>
-    </Card>
+    </div>
   );
 }
