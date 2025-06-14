@@ -69,7 +69,6 @@ export default function AcitivityMorePage() {
               <ImageSlider sliderDataArray={activities} setUpActivity={setUpActivity} togglePopup={togglePopup} />
               <ActivityListMore activities={activities} setUpActivity={setUpActivity} togglePopup={togglePopup} />
             </div>
-            <Footer />
           </div>
           <AcitvityPopup activity={activity} togglePopup={togglePopup} isPopupOpen={isPopupOpen} />
           <Image

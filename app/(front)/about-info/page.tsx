@@ -31,12 +31,12 @@ const AboutCard = () => {
 
   return (
     <>
-      <div className='flex flex-wrap sm:flex-row gap-14 w-full justify-center'>
+      <div className='grid sm:grid-cols-3 grid-cols-1 sm:flex-row gap-[24px] w-full justify-center'>
         {cardData.map((card) => (
           <div>
             <Card
               key={card.id}
-              className='py-4 rounded-xl max-w-64 min-h-80'
+              className='py-[32px] px-[24px] rounded-xl h-full'
               style={{
                 backgroundColor: '#E5F6FF',
               }}
@@ -78,19 +78,24 @@ const AboutInfo = () => {
   return (
     <>
       <div className='flex flex-col sm:flex-row mt-10 justify-center items-center gap-10'>
-        <div className='flex w-full sm:w-1/2 justify-center'>
-          <p className='text-xs sm:text-sm lg:text-lg leading-relaxed md:leading-loose text-left space-y-1'>
-            <span className='block'>
-              เราเป็นห้องปฏิบัติการที่มุ่งเน้นการพัฒนาวิจัย และพัฒนานิสิตให้มี
-            </span>
-            <span className='block'>
-              ทักษะด้านเครือข่ายคอมพิวเตอร์ (Network) การพัฒนาซอฟต์แวร์ DevOps
-            </span>
-            <span className='block'>
-              การประมวลผลบนคลาวด์ (Cloud) และวิทยาการข้อมูล (Data Science)
-            </span>
-            <span className='block'>ผ่านกิจกรรม 3 ส่วนหลัก</span>
-          </p>
+        <div className='flex flex-col gap-[40px] w-full sm:w-1/2 justify-center'>
+          <h1>
+            <span className='text-sky-500'>CNC</span> เราทำอะไร
+          </h1>
+          <div>
+            <p className='text-xs sm:text-sm lg:text-lg leading-relaxed md:leading-loose text-left space-y-1'>
+              <span className='block'>
+                เราเป็นห้องปฏิบัติการที่มุ่งเน้นการพัฒนาวิจัย และพัฒนานิสิตให้มี
+              </span>
+              <span className='block'>
+                ทักษะด้านเครือข่ายคอมพิวเตอร์ (Network) การพัฒนาซอฟต์แวร์ DevOps
+              </span>
+              <span className='block'>
+                การประมวลผลบนคลาวด์ (Cloud) และวิทยาการข้อมูล (Data Science)
+              </span>
+              <span className='block'>ผ่านกิจกรรม 3 ส่วนหลัก</span>
+            </p>
+          </div>
         </div>
         <div className='w-full sm:w-1/2 flex justify-center'>
           <Image
@@ -106,10 +111,7 @@ const AboutInfo = () => {
 
 const AboutMain = () => {
   return (
-    <div className='flex flex-col '>
-      <h1>
-        <span className='text-sky-500'>CNC</span> เราทำอะไร
-      </h1>
+    <div className='flex flex-col'>
       <div className='flex flex-col gap-10'>
         <AboutInfo />
         <AboutCard />

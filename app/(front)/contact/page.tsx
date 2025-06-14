@@ -6,9 +6,9 @@ import { FaFacebookSquare, FaInstagram, FaYoutube, FaMapMarkedAlt } from 'react-
 import { LuMapPin } from 'react-icons/lu';
 import { GoMail } from 'react-icons/go';
 import MapFrame from '@/components/map-frame';
-export default function Page() {
+export default function Contact() {
   return (
-    <main>
+    <>
       {/* <div className="max-w-[85rem] px-4 py-10 sm:px-6 lg:px-8 lg:py-14 mx-auto"> */}
       <div className='max-w-2xl mt-8 lg:max-w-5xl mx-auto'>
         <div className='text-center'>
@@ -66,6 +66,6 @@ export default function Page() {
         </div>
       </div>
       {/* </div> */}
-    </main>
+    </>
   );
 }

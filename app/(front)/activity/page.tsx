@@ -57,7 +57,6 @@ export default function ActivityPage() {
           setUpActivity={setUpActivity}
         />
         <div className='border-b border-gray-300 lg:border-none'></div>
-        <Footer />
       </div>
       <AcitvityPopup activity={activity} togglePopup={togglePopup} isPopupOpen={isPopupOpen} />
       <div>

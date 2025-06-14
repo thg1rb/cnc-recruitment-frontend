@@ -44,7 +44,7 @@ const components: { title: string; href: string }[] = [
 export default function Navbar() {
   const [isOpen, setIsOpen] = React.useState(false);
   return (
-    <div className='w-full'>
+    <div className='w-full '>
       <NavigationMenu className='py-[10px] sm:px-[48px] md:px-[70px] px-[25px]'>
         <div className='flex items-center'>
           <NavigationMenuList>
@@ -143,7 +143,11 @@ export default function Navbar() {
           </NavigationMenuList>
         </div>
         <div className='flex items-center'>
-          <button className='rounded-full border-black border-[1px] py-[11px] px-[22px] font-[400] text-[16px] hover:scale-90 transition-all hover:bg-black hover:text-white'>ติดต่อเรา</button>
+          <button className='rounded-full border-black border-[1px] py-[11px] px-[22px] font-[400] text-[16px] hover:scale-90 transition-all hover:bg-black hover:text-white'>
+            <Link href="#contact">
+              ติดต่อเรา
+            </Link>
+          </button>
         </div>
 
         <div className={` transition-all fixed top-[100px] left-[20px] right-[20px] rounded backdrop-blur-lg  bg-white/80 p-5 md:hidden ${isOpen ? "opacity-100 scale-100" : "scale-90 opacity-0 pointer-events-none"}`}>

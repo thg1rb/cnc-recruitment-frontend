@@ -4,10 +4,14 @@ import pic from '@/public/image/pics.png';
 import { about } from '@/data/about';
 import AboutInfo from '@/app/(front)/about-info/page';
 import ProfessorsSection from '@/components/professors-section';
+import AboutActivityHistory from '@/components/about-activity-history';
+import Contact from '../contact/page';
+import Footer from '@/components/layout/footer';
+import Link from 'next/link';
 export default function AboutPage() {
   return (
-    <main className='min-h-screen relative overflow-x-hidden overflow-y-scroll snap-y snap-mandatory h-screen scroll-smooth'>
-      <div className='flex flex-col justify-center justify-items-center items-center text-center gap-5 z-10 h-screen snap-start relative'>
+    <main className='min-h-screen relative overflow-x-hidden scroll-smooth'>
+      <div className='flex flex-col justify-center justify-items-center items-center text-center gap-5 z-10 snap-start relative h-screen'>
         <Image
           src={logo}
           width={254}
@@ -32,19 +36,10 @@ export default function AboutPage() {
             DevOps, การประมวลผลบนคลาวด์ (Cloud) และวิทยาการข้อมูล (Data Science)
           </p>
         </div>
-        <button className='bg-[#00A3F7] text-white rounded-full py-[11px] px-[22px]'>
+        <button className='bg-gray-500 text-white rounded-full py-[11px] px-[22px]'>
           เข้าร่วมกับเรา
         </button>
       </div>
-      {/* <section className="h-screen bg-red-200 flex items-center justify-center snap-start">
-        <h1 className="text-4xl font-bold">Section 1</h1>
-      </section>
-      <section className="h-screen bg-blue-200 flex items-center justify-center snap-start">
-        <h1 className="text-4xl font-bold">Section 2</h1>
-      </section>
-      <section className="h-screen bg-green-200 flex items-center justify-center snap-start">
-        <h1 className="text-4xl font-bold">Section 3</h1>
-      </section> */}
       <div className='h-screen relative bg-[radial-gradient(ellipse_at_center,_rgba(0,163,247,0.2)_0%,_rgba(0,163,247,0.08)_40%,_transparent_80%)]'>
         <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={500} height={269} className="z-0 absolute -left-[150px] top-[307px] animate-floatX" />
         <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={288} height={155} className="z-0 absolute left-[173px] top-[62px] animate-floatX" />
@@ -52,10 +47,23 @@ export default function AboutPage() {
         <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[510px] top-[518px] animate-floatX" />
         <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[310px] top-[818px] animate-floatX" />
       </div>
-      <div className=' h-screen snap-start pt-40 pb-40 flex flex-col' id='test'>
-        <AboutInfo/>
-        <div className='sm:m-20'>
+      <div className='max-w-[1208px] xl:mx-auto mx-10 flex flex-col ' >
+        <div className='mt-[300px]'>
+          <AboutInfo />
+        </div>
+        <div className='relative bg-[radial-gradient(ellipse_at_center,_rgba(0,163,247,0.2)_0%,_rgba(0,163,247,0.08)_40%,_transparent_80%)] mt-[300px]'>
+          <AboutActivityHistory />
+          <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={500} height={269} className="-z-10 absolute -left-[150px] top-[307px] animate-floatX" />
+          <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={288} height={155} className="-z-10 absolute left-[173px] top-[62px] animate-floatX" />
+          <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={560} height={253} className="-z-10 absolute -right-[173px] top-[45px] animate-floatX" />
+          <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="-z-10 absolute right-[510px] top-[518px] animate-floatX" />
+          <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="-z-10 absolute right-[310px] top-[818px] animate-floatX" />
+        </div>
+        <div className='mt-[300px]'>
           <ProfessorsSection />
+        </div>
+        <div className='mt-[300px] mb-[200px]' id='contact'>
+          <Contact />
         </div>
       </div>
       <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={500} height={269} className="z-0 absolute -left-[150px] top-[307px] animate-floatX" />
@@ -63,6 +71,6 @@ export default function AboutPage() {
       <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={560} height={253} className="z-0 absolute -right-[173px] top-[45px] animate-floatX" />
       <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[510px] top-[518px] animate-floatX" />
       <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[310px] top-[818px] animate-floatX" />
-    </main>
+    </main >
   );
 }
