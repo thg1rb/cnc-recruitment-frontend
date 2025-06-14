@@ -35,11 +35,11 @@ export default function AboutActivityHistory() {
   const router = useRouter();
   return (
     <div>
-      <div className='flex sm:flex-row justify-between gap-6 flex-col'>
-        <p className='text-4xl xl:text-[64px] sm:text-[50px] text-[32px] sm:text-left text-center font-bold leading-normal'>กิจกรรม <span className='text-[#00A3F7]'>CNC</span> <br /> ที่ผ่านมา</p>
-        <p className=' leading-relaxed md:leading-loose space-y-1 max-w-[592px] w-full xl:text-[20px] text-[16px]'>ที่ผ่านมาเราส่งเสริมให้นิสิตมีกระบวนการคิดวิเคราะห์และการบูรณาการ ศาสตร์วิทยาการคอมพิวเตอร์ ผ่านการทำกิจกรรมนอกบทเรียนต่างๆ การเข้าร่วมประกวด งานประชุมวิชาการ ตลอดจนกิจกรรมทั้งในประเทศ และต่างประเทศ</p>
+      <div className='flex flex-col lg:flex-row justify-between items-center gap-6'>
+        <p className='text-4xl xl:text-[64px] sm:text-[50px] text-[32px] lg:text-left text-center font-bold leading-normal'>กิจกรรม <span className='text-[#00A3F7]'>CNC</span> <br /> ที่ผ่านมา</p>
+        <p className=' leading-relaxed md:leading-loose space-y-1 max-w-[592px] w-full xl:text-[20px] text-[16px] text-center lg:text-left'>ที่ผ่านมาเราส่งเสริมให้นิสิตมีกระบวนการคิดวิเคราะห์และการบูรณาการ ศาสตร์วิทยาการคอมพิวเตอร์ ผ่านการทำกิจกรรมนอกบทเรียนต่างๆ การเข้าร่วมประกวด งานประชุมวิชาการ ตลอดจนกิจกรรมทั้งในประเทศ และต่างประเทศ</p>
       </div>
-      <div className='mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6'>
+      <div className='mt-10 grid grid-cols-1 lg:grid-cols-3 gap-6'>
         {Items.map(item => (
           <button key={item.date} className='relative h-[500px] rounded-3xl overflow-hidden transition-all hover:scale-95' onClick={() => router.push(item.route)}>
             <div className='w-full h-full relative'>
@@ -47,7 +47,7 @@ export default function AboutActivityHistory() {
             </div>
             <div className='absolute left-0 bottom-0 flex justify-between items-end gap-2 w-full p-4 bg-black/[.5] backdrop-blur-lg border-t border-[#111111]/[.15]'>
               <div className='flex flex-col justify-between'>
-                <p className='w-full h-[56px] text-white text-xl text-left font-bold overflow-hidden'>{item.title}</p>
+                <p className='w-full h-[56px] text-white text-md lg:text-xl text-left font-bold overflow-hidden'>{item.title}</p>
                 <p className='mt-1 text-white text-sm text-left'>{item.date}</p>
               </div>
               <div>
