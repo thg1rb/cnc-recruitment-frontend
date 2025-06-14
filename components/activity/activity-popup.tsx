@@ -10,7 +10,7 @@ export default function AcitvityPopup({ activity, togglePopup, isPopupOpen }: { 
 
   return <>
     {activity === null ? <div></div> :
-      <div className={`transition-all fixed left-0 right-0 top-0 bottom-0 bg-black/50 z-50 flex justify-center items-center ${isPopupOpen ? "opacity-100" : "opacity-0 pointer-events-none"}`} onClick={() => {
+      <div className={`transition-all fixed left-0 right-0 top-0 bottom-0 backdrop-blur-sm bg-black/25 z-50 flex justify-center items-center ${isPopupOpen ? "opacity-100" : "opacity-0 pointer-events-none"}`} onClick={() => {
         togglePopup()
       }}>
         <div className={`flex flex-col gap-5 transition-all p-8 mx-10 rounded-[16px] w-full max-w-[1032px] h-[688px] bg-white ${isPopupOpen ? "scale-100" : "scale-90"}`} onClick={(e) => e.stopPropagation()}>

@@ -150,7 +150,10 @@ export default function Navbar() {
           </button>
         </div>
 
-        <div className={` flex justify-center items-center transition-all fixed top-[99px] left-[20px] right-[20px] rounded-md backdrop-blur-lg  bg-white/80 p-5 md:hidden ${isOpen ? "opacity-100 scale-100" : "scale-90 opacity-0 pointer-events-none"}`}>
+      </NavigationMenu>
+      {/* <NavigationMenu className='top-[58px] z-0 opacity-0'>{isOpen ? <NavbarSheet /> : <div></div>}</NavigationMenu> */}
+      <NavigationMenu>
+        <div className={`  flex justify-center items-center transition-all fixed top-[99px] left-[20px] right-[20px] text-white rounded-md backdrop-blur-lg  bg-black/70 p-5 md:hidden ${isOpen ? "opacity-100 scale-100" : "scale-90 opacity-0 pointer-events-none"}`}>
           <button className='flex flex-col items-center justify-center gap-5 list-none' onClick={() => {
             setIsOpen(!isOpen)
           }}>
@@ -184,7 +187,6 @@ export default function Navbar() {
           </button>
         </div>
       </NavigationMenu>
-      {/* <NavigationMenu className='top-[58px] z-0 opacity-0'>{isOpen ? <NavbarSheet /> : <div></div>}</NavigationMenu> */}
     </div>
   );
 }
