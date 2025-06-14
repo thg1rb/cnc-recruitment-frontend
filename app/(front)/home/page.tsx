@@ -11,7 +11,7 @@ import Link from 'next/link';
 export default function AboutPage() {
   return (
     <main className='min-h-screen relative overflow-x-hidden scroll-smooth'>
-      <div className='flex flex-col justify-center justify-items-center items-center text-center gap-5 z-10 snap-start relative h-screen'>
+      <div className='flex flex-col justify-center justify-items-center items-center text-center gap-5 z-10 snap-start relative h-screen xl:mx-auto mx-10'>
         <Image
           src={logo}
           width={254}
@@ -31,7 +31,7 @@ export default function AboutPage() {
               Research Laboratory{' '}
             </h1>
           </div>
-          <p className='text-balance '>
+          <p className='text-balance  leading-relaxed md:leading-loose space-y-1'>
             ห้องปฏิบัติการที่มุ่งเน้นพัฒนาความรู้ และทักษะด้านเครือข่ายคอมพิวเตอร์ (Network) การพัฒนาซอฟต์แวร์ <br />
             DevOps, การประมวลผลบนคลาวด์ (Cloud) และวิทยาการข้อมูล (Data Science)
           </p>

@@ -150,8 +150,10 @@ export default function Navbar() {
           </button>
         </div>
 
-        <div className={` transition-all fixed top-[100px] left-[20px] right-[20px] rounded backdrop-blur-lg  bg-white/80 p-5 md:hidden ${isOpen ? "opacity-100 scale-100" : "scale-90 opacity-0 pointer-events-none"}`}>
-          <div className='flex flex-col items-center gap-5 list-none'>
+        <div className={` flex justify-center items-center transition-all fixed top-[99px] left-[20px] right-[20px] rounded-md backdrop-blur-lg  bg-white/80 p-5 md:hidden ${isOpen ? "opacity-100 scale-100" : "scale-90 opacity-0 pointer-events-none"}`}>
+          <button className='flex flex-col items-center justify-center gap-5 list-none' onClick={() => {
+            setIsOpen(!isOpen)
+          }}>
             <NavigationMenuItem>
               <Link
                 href='/home'
@@ -179,7 +181,7 @@ export default function Navbar() {
                 <NavigationMenuLink className={navigationMenuTriggerStyle()}>อาจารย์ประจำห้องปฏิบัติการ</NavigationMenuLink>
               </Link>
             </NavigationMenuItem>
-          </div>
+          </button>
         </div>
       </NavigationMenu>
       {/* <NavigationMenu className='top-[58px] z-0 opacity-0'>{isOpen ? <NavbarSheet /> : <div></div>}</NavigationMenu> */}

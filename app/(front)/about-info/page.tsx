@@ -79,21 +79,15 @@ const AboutInfo = () => {
     <>
       <div className='flex flex-col sm:flex-row mt-10 justify-center items-center gap-10'>
         <div className='flex flex-col gap-[40px] w-full sm:w-1/2 justify-center'>
-          <h1 className='text-center sm:text-left text-[64px]'>
+          <p className='text-center xl:text-[64px] sm:text-[50px] text-[32px] font-bold w-full sm:text-left'>
             <span className='text-sky-500'>CNC</span> เราทำอะไร
-          </h1>
+          </p>
           <div>
-            <p className='text-xs sm:text-[16px] lg:text-[18px] text-center sm:text-left leading-relaxed md:leading-loose space-y-1'>
-              <span className='block'>
-                เราเป็นห้องปฏิบัติการที่มุ่งเน้นการพัฒนาวิจัย และพัฒนานิสิตให้มี
-              </span>
-              <span className='block'>
-                ทักษะด้านเครือข่ายคอมพิวเตอร์ (Network) การพัฒนาซอฟต์แวร์ DevOps
-              </span>
-              <span className='block'>
-                การประมวลผลบนคลาวด์ (Cloud) และวิทยาการข้อมูล (Data Science)
-              </span>
-              <span className='block'>ผ่านกิจกรรม 3 ส่วนหลัก</span>
+            <p className='xl:text-[20px] text-[16px] text-left sm:text-left leading-relaxed md:leading-loose space-y-1'>
+              เราเป็นห้องปฏิบัติการที่มุ่งเน้นการพัฒนาวิจัย และพัฒนานิสิตให้มี
+              ทักษะด้านเครือข่ายคอมพิวเตอร์ (Network) การพัฒนาซอฟต์แวร์ DevOps
+              การประมวลผลบนคลาวด์ (Cloud) และวิทยาการข้อมูล (Data Science)
+              ผ่านกิจกรรม 3 ส่วนหลัก
             </p>
           </div>
         </div>
