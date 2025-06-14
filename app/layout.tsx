@@ -6,6 +6,7 @@ import type { Metadata } from 'next';
 import { ThemeProvider } from '@/components/theme-provider';
 import { Noto_Sans_Thai } from 'next/font/google';
 import QueryClientProvider from '@/lib/react-query/QueryClientProvider';
+import Footer from '@/components/layout/footer';
 
 export const metadata: Metadata = {
   title: 'CNC Lab',
@@ -25,17 +26,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang='th'>
+    <html lang='th' className=' scroll-smooth'>
       <body className={notoSanThai.className}>
         <QueryClientProvider>
-        <ThemeProvider
-          attribute='class'
-          defaultTheme='class'
-          enableSystem
-          disableTransitionOnChange
-        >
-          {children}
-        </ThemeProvider>
+          <ThemeProvider
+            attribute='class'
+            defaultTheme='class'
+            enableSystem
+            disableTransitionOnChange
+          >
+            {children}
+          </ThemeProvider>
         </QueryClientProvider>
       </body>
     </html>

@@ -14,7 +14,7 @@ export default function MapFrame() {
 
   return (
     <div
-      className='group h-80 relative rounded-xl border border-white/10 bg-sky-400 p-1 shadow-2xl'
+      className='group h-80 relative rounded-xl border-2 border-[#006DA5]'
       onMouseMove={handleMouseMove}
     >
       <motion.div

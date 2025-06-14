@@ -2,57 +2,75 @@ import Image from 'next/image';
 import logo from '@/public/image/cnclogo.png';
 import pic from '@/public/image/pics.png';
 import { about } from '@/data/about';
-import Activity from '@/components/activity-card';
-
+import AboutInfo from '@/app/(front)/about-info/page';
+import ProfessorsSection from '@/components/professors-section';
+import AboutActivityHistory from '@/components/about-activity-history';
+import Contact from '@/components/contact';
+import Footer from '@/components/layout/footer';
+import Link from 'next/link';
 export default function AboutPage() {
   return (
-    <main className='flex flex-col justify-center items-center gap-20'>
-      <div className='flex flex-col justify-center justify-items-center items-center text-center gap-5'>
+    <main className='min-h-screen relative overflow-x-hidden scroll-smooth'>
+      <div className='flex flex-col justify-center justify-items-center items-center text-center gap-5 z-10 snap-start relative h-screen'>
         <Image
           src={logo}
-          width={266}
+          width={254}
+          height={130}
           alt='logo'
         />
-        <h1>
-          <span className='text-sky-500'>C</span>
-          ommunications, i
-          <span className='text-sky-500'>N</span>tegrated
-          Systems{' '}
-        </h1>
-        <h1>
-          and <span className='text-sky-500'>C</span>loud
-          Research Laboratory{' '}
-        </h1>
-        <p className='text-balance '>
-          ห้องปฏิบัติการและวิจัย CNC
-          สังกัดภาควิชาวิทยาการคอมพิวเตอร์ <br />
-          คณะวิทยาศาสตร์ มหาวิทยาลัยเกษตรศาสตร์ บางเขน
-        </p>
+        <div className='flex flex-col gap-[50px] '>
+          <div className=''>
+            <h1 className='font-[500]'>
+              <span className='text-sky-500'>C</span>
+              ommunications, i
+              <span className='text-sky-500'>N</span>tegrated
+              Systems{' '}
+            </h1>
+            <h1 className='font-[500]'>
+              and <span className='text-sky-500'>C</span>loud
+              Research Laboratory{' '}
+            </h1>
+          </div>
+          <p className='text-balance '>
+            ห้องปฏิบัติการที่มุ่งเน้นพัฒนาความรู้ และทักษะด้านเครือข่ายคอมพิวเตอร์ (Network) การพัฒนาซอฟต์แวร์ <br />
+            DevOps, การประมวลผลบนคลาวด์ (Cloud) และวิทยาการข้อมูล (Data Science)
+          </p>
+        </div>
+        <button className='bg-gray-400 text-white rounded-full py-[11px] px-[22px] cursor-default'>
+          ติดตามการรับสมัครเร็ว ๆ นี้
+        </button>
       </div>
-      <div className='w-4/5'>
-        {/* <div >  */}
-        <div className='flex  flex-col-reverse justify-between justify-items-center  md:flex-row pt-5'>
-          <div className='flex flex-col gap-2 w-3/5 '>
-            <h1>Activities & Research</h1>
-            <p>
-              Communication Networks, Data Science, Web
-              Technology, Software Engineer and
-              Applications, IoT, Deep Learning เป็นต้น
-            </p>
-            <li>C With ต้องสู้</li>
-            <li>Fun(d) Com</li>
-            <li>Python Clinic</li>
-          </div>
-          <div>
-            <Image
-              src={pic}
-              alt='logo'
-              width={470}
-            />
-          </div>
-          {/* </div> */}
+      <div className='h-screen relative bg-[radial-gradient(ellipse_at_center,_rgba(0,163,247,0.2)_0%,_rgba(0,163,247,0.08)_40%,_transparent_80%)]'>
+        <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={500} height={269} className="z-0 absolute -left-[150px] top-[307px] animate-floatX" />
+        <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={288} height={155} className="z-0 absolute left-[173px] top-[62px] animate-floatX" />
+        <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={560} height={253} className="z-0 absolute -right-[173px] top-[45px] animate-floatX" />
+        <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[510px] top-[518px] animate-floatX" />
+        <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[310px] top-[818px] animate-floatX" />
+      </div>
+      <div className='max-w-[1208px] xl:mx-auto mx-10 flex flex-col ' >
+        <div className='mt-[300px]'>
+          <AboutInfo />
+        </div>
+        <div className='relative bg-[radial-gradient(ellipse_at_center,_rgba(0,163,247,0.2)_0%,_rgba(0,163,247,0.08)_40%,_transparent_80%)] mt-[300px]'>
+          <AboutActivityHistory />
+          <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={500} height={269} className="-z-10 absolute -left-[150px] top-[307px] animate-floatX" />
+          <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={288} height={155} className="-z-10 absolute left-[173px] top-[62px] animate-floatX" />
+          <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={560} height={253} className="-z-10 absolute -right-[173px] top-[45px] animate-floatX" />
+          <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="-z-10 absolute right-[510px] top-[518px] animate-floatX" />
+          <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="-z-10 absolute right-[310px] top-[818px] animate-floatX" />
+        </div>
+        <div className='mt-[300px]'>
+          <ProfessorsSection />
+        </div>
+        <div className='mt-[300px] mb-[200px]' id='contact'>
+          <Contact />
         </div>
       </div>
-    </main>
+      <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={500} height={269} className="z-0 absolute -left-[150px] top-[307px] animate-floatX" />
+      <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={288} height={155} className="z-0 absolute left-[173px] top-[62px] animate-floatX" />
+      <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={560} height={253} className="z-0 absolute -right-[173px] top-[45px] animate-floatX" />
+      <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[510px] top-[518px] animate-floatX" />
+      <Image src={"/image/activity-more/cloud.png"} alt="Cloud" width={383} height={173} className="z-0 absolute right-[310px] top-[818px] animate-floatX" />
+    </main >
   );
 }

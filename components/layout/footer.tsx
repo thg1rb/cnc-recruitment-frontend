@@ -19,19 +19,21 @@ import { Button } from '../ui/button';
 
 export default function Footer() {
   return (
-    <div className='flex items-end'>
-      <div className='flex justify-center w-full mt-16 py-[16px] sm:px-[48px] md:px-[70px] px-[25px]'>
-        <a href='/'>
-          <Image
-            src='/image/cncLogo.svg'
-            width={64}
-            height={47}
-            priority
-            alt='logo'
-          />
-        </a>
-        <Button variant='link'>Privacy Policy</Button>
-      </div>
+    <div className='flex flex-col gap-y-2 w-full items-center lg:mt-20 mb-10'>
+      <a href='/'>
+        <Image
+          src='/image/cnclogo.png'
+          width={64}
+          height={47}
+          priority
+          alt='logo'
+        />
+      </a>
+      <p className='text-sm lg:text-base'>Privacy Policy</p>
+      <p className='text-xs lg:text-sm text-center text-gray-700'>
+        ห้องปฏิบัติการและวิจัยสังกัดภาควิชาวิทยาการคอมพิวเตอร์ คณะวิทยาศาสตร์
+        มหาวิทยาลัยเกษตรศาสตร์ บางเขน
+      </p>
     </div>
   );
 }
