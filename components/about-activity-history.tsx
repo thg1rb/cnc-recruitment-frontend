@@ -36,8 +36,8 @@ export default function AboutActivityHistory() {
   return (
     <div>
       <div className='flex sm:flex-row justify-between gap-6 flex-col'>
-        <h1 className='text-4xl xl:text-[64px]'>กิจกรรม <span className='text-[#00A3F7]'>CNC</span> <br /> ที่ผ่านมา</h1>
-        <p className='max-w-[592px] w-full text-lg xl:text-xl'>ที่ผ่านมาเราส่งเสริมให้นิสิตมีกระบวนการคิดวิเคราะห์และการบูรณาการ ศาสตร์วิทยาการคอมพิวเตอร์ ผ่านการทำกิจกรรมนอกบทเรียนต่างๆ การเข้าร่วมประกวด งานประชุมวิชาการ ตลอดจนกิจกรรมทั้งในประเทศ และต่างประเทศ</p>
+        <p className='text-4xl xl:text-[64px] sm:text-[50px] text-[32px] sm:text-left text-center font-bold leading-normal'>กิจกรรม <span className='text-[#00A3F7]'>CNC</span> <br /> ที่ผ่านมา</p>
+        <p className=' leading-relaxed md:leading-loose space-y-1 max-w-[592px] w-full xl:text-[20px] text-[16px]'>ที่ผ่านมาเราส่งเสริมให้นิสิตมีกระบวนการคิดวิเคราะห์และการบูรณาการ ศาสตร์วิทยาการคอมพิวเตอร์ ผ่านการทำกิจกรรมนอกบทเรียนต่างๆ การเข้าร่วมประกวด งานประชุมวิชาการ ตลอดจนกิจกรรมทั้งในประเทศ และต่างประเทศ</p>
       </div>
       <div className='mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6'>
         {Items.map(item => (
