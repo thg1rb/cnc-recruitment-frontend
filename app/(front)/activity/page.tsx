@@ -1,4 +1,5 @@
 'use client'
+
 import React, { useState } from 'react';
 import ActivityList from '@/components/activity/activity-list';
 import ImageSlider from '@/components/activity/ImageSlider';
