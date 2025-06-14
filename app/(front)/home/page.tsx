@@ -10,7 +10,7 @@ import Footer from '@/components/layout/footer';
 import Link from 'next/link';
 export default function AboutPage() {
   return (
-    <main className='min-h-screen relative overflow-x-hidden scroll-smooth'>
+    <main className='min-h-screen relative overflow-x-hidden pt-[5.8rem] scroll-smooth'>
       <div className='flex flex-col justify-center justify-items-center items-center text-center gap-5 z-10 snap-start relative h-screen xl:mx-auto mx-10'>
         <Image
           src={logo}
