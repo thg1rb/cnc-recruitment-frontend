@@ -2,9 +2,11 @@ import { Activity } from "@/type/ActivityMore";
 import { MinimizeIcon } from "../icon";
 import Image from "next/image";
 import { useState } from "react";
+import { sessionActivities } from "@/data/activities";
 
 export default function AcitvityPopup({ activity, togglePopup, isPopupOpen }: { activity: Activity | null, togglePopup: () => void, isPopupOpen: boolean }) {
   const [isHoveredIcon, setIsHoveredIcon] = useState<boolean>(false);
+  const isSessionActivity = activity && sessionActivities.some((session) => session.title === activity.title);
 
   return <>
     {activity === null ? <div></div> :
@@ -24,7 +26,7 @@ export default function AcitvityPopup({ activity, togglePopup, isPopupOpen }: { 
             </button>
           </div>
           <div className="max-w-[984px] relative h-[474px] rounded-[16px] overflow-hidden">
-            <Image src={activity.image} alt={activity.title} fill className="object-cover" />
+            <Image src={activity.image} alt={activity.title} fill className={`${isSessionActivity ? "object-contain" : "object-cover"}`} />
           </div>
           <div className="flex gap-5">
             <div className="flex flex-col flex-1">

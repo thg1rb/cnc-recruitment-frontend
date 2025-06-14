@@ -5,7 +5,7 @@ import { about } from '@/data/about';
 import AboutInfo from '@/app/(front)/about-info/page';
 import ProfessorsSection from '@/components/professors-section';
 import AboutActivityHistory from '@/components/about-activity-history';
-import Contact from '../contact/page';
+import Contact from '@/components/contact';
 import Footer from '@/components/layout/footer';
 import Link from 'next/link';
 export default function AboutPage() {
@@ -36,8 +36,8 @@ export default function AboutPage() {
             DevOps, การประมวลผลบนคลาวด์ (Cloud) และวิทยาการข้อมูล (Data Science)
           </p>
         </div>
-        <button className='bg-gray-500 text-white rounded-full py-[11px] px-[22px]'>
-          เข้าร่วมกับเรา
+        <button className='bg-gray-400 text-white rounded-full py-[11px] px-[22px] cursor-default'>
+          ติดตามการรับสมัครเร็ว ๆ นี้
         </button>
       </div>
       <div className='h-screen relative bg-[radial-gradient(ellipse_at_center,_rgba(0,163,247,0.2)_0%,_rgba(0,163,247,0.08)_40%,_transparent_80%)]'>

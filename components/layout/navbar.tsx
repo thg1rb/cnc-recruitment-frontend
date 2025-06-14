@@ -89,7 +89,7 @@ export default function Navbar() {
                   legacyBehavior
                   passHref
                 >
-                  <NavigationMenuLink className={navigationMenuTriggerStyle()}>ผลงาน/กิจกรรม</NavigationMenuLink>
+                  <NavigationMenuLink className={navigationMenuTriggerStyle()}>ผลงานและกิจกรรม</NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
               <NavigationMenuItem>
@@ -144,7 +144,7 @@ export default function Navbar() {
         </div>
         <div className='flex items-center'>
           <button className='rounded-full border-black border-[1px] py-[11px] px-[22px] font-[400] text-[16px] hover:scale-90 transition-all hover:bg-black hover:text-white'>
-            <Link href="#contact">
+            <Link href="/home#contact">
               ติดต่อเรา
             </Link>
           </button>
@@ -172,7 +172,7 @@ export default function Navbar() {
             </NavigationMenuItem>
             <NavigationMenuItem>
               <Link
-                href='#test'
+                href='/professors'
                 legacyBehavior
                 passHref
               >

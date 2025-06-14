@@ -11,7 +11,7 @@ export default function ProfessorPage() {
     <main className='flex flex-col justify-start items-center gap-20 mt-20 pt-10'>
       <div className='flex flex-col justify-start justify-items-center sm:justify-items-start items-center sm:items-start text-center gap-5 '>
         <h1 className='text-3xl sm:text-4xl md:text-5xl font-bold'>
-          <span className='text-black'>อาจารย์ และบุคลากรใน </span>
+          <span className='text-black'>อาจารย์และบุคลากรใน </span>
           <span className='text-[#00A3F7]'>CNC </span>
         </h1>
 

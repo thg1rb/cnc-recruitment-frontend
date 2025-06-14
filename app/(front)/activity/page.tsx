@@ -2,7 +2,6 @@
 import React, { useState } from 'react';
 import ActivityList from '@/components/activity/activity-list';
 import ImageSlider from '@/components/activity/ImageSlider';
-import Footer from '@/components/layout/footer';
 import Image from 'next/image';
 import {
   conferenceActivities,
@@ -25,7 +24,7 @@ export default function ActivityPage() {
   }
 
   return (
-    <div className='h-full w-full relative overflow-hidden pt-[5.8rem]'>
+    <div className='h-full w-full relative overflow-hidden pt-[5.8rem] mb-[30px]'>
       <div className='z-10 relative max-w-[1032px] m-auto flex flex-col gap-y-[32px] px-[30px] lg:px-0'>
         <div className='flex flex-col gap-y-[20px] lg:ap-y-[40px]'>
           <p className='text-[40px] lg:text-[60px] text-center lg:text-left font-bold'>

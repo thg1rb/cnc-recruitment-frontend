@@ -19,7 +19,7 @@ import { Button } from '../ui/button';
 
 export default function Footer() {
   return (
-    <div className='flex flex-col w-full items-center lg:mt-20 mb-10'>
+    <div className='flex flex-col gap-y-2 w-full items-center lg:mt-20 mb-10'>
       <a href='/'>
         <Image
           src='/image/cnclogo.png'
@@ -29,7 +29,7 @@ export default function Footer() {
           alt='logo'
         />
       </a>
-      <Button variant='link' className='text-sm lg:text-base'>Privacy Policy</Button>
+      <p className='text-sm lg:text-base'>Privacy Policy</p>
       <p className='text-xs lg:text-sm text-center text-gray-700'>
         ห้องปฏิบัติการและวิจัยสังกัดภาควิชาวิทยาการคอมพิวเตอร์ คณะวิทยาศาสตร์
         มหาวิทยาลัยเกษตรศาสตร์ บางเขน

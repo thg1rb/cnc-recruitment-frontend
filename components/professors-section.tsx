@@ -9,7 +9,7 @@ export default function ProfessorsSection() {
   const [professorID, setProfessorID] = useState('');
   return (
     <div className='items-center'>
-      <h1 className='py-4'>
+      <h1 className='py-4 text-[64px]'>
         <span>อาจารย์และ</span> <br />
         <span>บุคลากรใน </span>
         <span className='text-[#00A3F7]'>CNC</span>

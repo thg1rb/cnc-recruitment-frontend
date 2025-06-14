@@ -53,7 +53,7 @@ export default function AcitivityMorePage() {
   return (!activityMap[activityKey]) ? notFound()
     : (
       <>
-        <div className='h-full w-full relative overflow-hidden pt-[5.8rem]'>
+        <div className='h-full w-full relative overflow-hidden pt-[5.8rem] mb-[30px]'>
           <div className='max-w-[1092px] mx-auto flex flex-col gap-y-[32px] overflow-x-hidden px-[30px]'>
             <div className='z-10 relative flex flex-col'>
               <p className='text-[40px] lg:text-[60px] text-center lg:text-left font-bold '>
@@ -61,7 +61,7 @@ export default function AcitivityMorePage() {
               </p>
               <div className='hidden lg:flex gap-[24px] items-center mb-[32px] z-10'>
                 <button className='hover:scale-90 transition-all' onMouseEnter={() => setIsHoveredIcon(true)} onMouseLeave={() => setIsHoveredIcon(false)} onClick={() => {
-                  router.push('/activity')
+                  router.back()
                 }}>
                   <BackIcon isHovered={isHoveredIcon} />
                 </button>

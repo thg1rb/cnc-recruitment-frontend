@@ -12,7 +12,7 @@ export default function Contact() {
     <main>
       <div className='max-w-2xl mt-8 lg:max-w-5xl mx-auto'>
         <div className='text-center'>
-          <h1 className='text-4xl xl:text-6xl'>ติดต่อเรา <span className='text-[#00A3F7]'>CNC</span></h1>
+          <h1 className='text-4xl xl:text-[64px]'>ติดต่อเรา <span className='text-[#00A3F7]'>CNC</span></h1>
           <div className='text-center gap-x-7 py-6 mt-5 lg:mt-8'>
             <Link href='https://www.facebook.com/CNCXisAwesome?mibextid=2JQ9oc'>
               <Button variant='link'>
