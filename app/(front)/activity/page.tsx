@@ -29,7 +29,7 @@ export default function ActivityPage() {
       <div className='z-10 relative max-w-[1032px] m-auto flex flex-col gap-y-[32px] px-[30px] lg:px-0'>
         <div className='flex flex-col gap-y-[20px] lg:ap-y-[40px]'>
           <p className='text-[40px] lg:text-[60px] text-center lg:text-left font-bold'>
-            ผลงานและกิจกรรมของพวกเรา <span className='text-blue-400'>CNC</span>
+            ผลงานและกิจกรรมของพวกเรา <span className='text-[#00A3F7]'>CNC</span>
           </p>
           <ImageSlider sliderDataArray={allActivities} setUpActivity={setUpActivity} togglePopup={togglePopup} />
         </div>
