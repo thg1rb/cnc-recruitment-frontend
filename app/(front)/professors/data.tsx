@@ -69,9 +69,9 @@ B.Pharm, (Hons.)\n Chiangmai University, Thailand. 2533`,
     image: '/image/D1416.jpeg',
     email: 'sukumal.i@ku.th',
     expertise: 'Computer Networks & Internet Technologies, Internet of Things (IoT), Blockchain & Security.',
-    education: `Ph.D. in Computer Science,\n University of Southern California, U.S.A.\n
-M.S. in Computer Science,\n University of Southern California, U.S.A.\n
-B.S. in Computer Science,\n Indiana University of Pennsylvania, PA, U.S.A.`,
+    education: `Ph.D. in Computer Science,\n University of Southern California, U.S.A. 2545\n
+M.S. in Computer Science,\n University of Southern California, U.S.A. 2535\n
+B.S. in Computer Science,\n Indiana University of Pennsylvania, PA, U.S.A. 2534`,
     works: {
       2567: [
         'เอกรัตน์ ศักดิ์ถาวรเลิศ, สุขุมาล กิติสิน, กลิกา สุขสมบูรณ์. (2567). โมบายแอปพลิเคชันเพื่อจัดการคีย์และถอดรหัสข้อมูล สำหรับอุปกรณ์ IoT. In the 20th National Conference on Computing and Information Technology (NCCIT 2024).',

@@ -26,7 +26,7 @@ export default function AcitvityPopup({ activity, togglePopup, isPopupOpen }: { 
             </button>
           </div>
           <div className="max-w-[984px] relative h-[474px] rounded-[16px] overflow-hidden">
-            <Image src={activity.image} alt={activity.title} fill className={`${isSessionActivity ? "object-contain" : "object-cover"}`} />
+            <Image src={activity.image} alt={activity.title} fill className={`${isSessionActivity ? "object-contain" : "object-contain lg:object-cover"}`} />
           </div>
           <div className="flex gap-5">
             <div className="flex flex-col flex-1">
