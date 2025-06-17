@@ -217,7 +217,7 @@ B.S.E. in Computer Science and Engineering,\n University of Pennsylvania, USA. 2
         'J. Kanjanasupawan, A. Srivihok, W. Suwannik, and U. Sammapun. (2565). Prediction Sequence Patterns of Tourist from the Tourism Website by Hybrid Deep Learning Techniques. Engineering Journal. 26(7): 35-48. DOI: doi.org/10.4186/ej.2022.26.7.35',
       ],
       2564: [
-        'J. Intasorn, S. Gertphol and U. Sammapun. (2564). Thai Sentiment Lexicon Construction. 13th International Conference on Knowledge and Smart Technology (KST). DOI: 10.1109/KST51265.2021.9415804.',
+        'J. Intasorn, S. Gertphol and U. Sammapun. (2564). Thai Sentiment Lexicon Construction. 13th International Conference on Knowledge and Smart Technology (KST).',
       ],
       2560: [
         'Mathawan Jaiwai and Usa Sammapun. (2560). Extracting UML class diagrams from Software requirements in Thai using NLP. 14th International Joint Conference on Computer Science and Software Engineering (JCSSE).',
